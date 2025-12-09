@@ -1,0 +1,452 @@
+"Source Name","E-Mail From",Subject,"Date Received","Message ID",Path,"Thread ID","Data Source","E-Mail To","Has Attachments","Message (Plaintext)"
+Drafts,sonyamacoit@outlook.com;,"Mission Logistics and Preliminary Analysis","2024-01-03 10:42:46 GMT","Not available","/outlook.office365.com/Drafts","e8cafcca-d24c-4ac4-a582-3125ab09639b",CrypticWilds.000,,,
+Drafts,sonyamacoit@outlook.com;,"Mission Logistics and Preliminary Analysis","2024-01-03 11:07:46 GMT","Not available","/outlook.office365.com/Drafts","e8cafcca-d24c-4ac4-a582-3125ab09639b",CrypticWilds.000,marteneleroux@proton.me;,,
+Drafts,sonyamacoit@outlook.com;,"Re: Fwd: Drone surveillance and permits - now obtained","2024-01-17 12:56:51 GMT","Not available","/outlook.office365.com/Drafts","77ba5f5d-0467-4ba0-b3de-b05b34310893",CrypticWilds.000,thescout@skiff.com;,,
+Drafts,sonyamacoit@outlook.com;,"Re: Some pictures I took","2024-01-26 09:12:55 GMT","Not available","/outlook.office365.com/Drafts","368348a6-6190-4fab-8580-bd96c0ed5abf",CrypticWilds.000,"marteneleroux@proton.me; thescout@skiff.com;",Yes,
+Drafts,sonyamacoit@outlook.com;,"RE: Results of first scout at alpha","2024-02-06 10:15:30 GMT","Not available","/outlook.office365.com/Drafts","e647cc13-9d75-4a6c-9171-b08cbdba5a18",CrypticWilds.000,"marteneleroux@proton.me; thescout@skiff.com; lunavanderschyff@outlook.com;",,
+Drafts,sonyamacoit@outlook.com;,...,"2024-02-20 11:43:43 GMT","Not available","/outlook.office365.com/Drafts","2ca80274-3db1-4b8a-8b17-7ed5515b837d",CrypticWilds.000,thescout@skiff.com;,Yes,
+Drafts,sonyamacoit@outlook.com;,...,"2024-02-21 08:34:08 GMT","Not available","/outlook.office365.com/Drafts","2ca80274-3db1-4b8a-8b17-7ed5515b837d",CrypticWilds.000,,Yes,
+Drafts,sonyamacoit@outlook.com;,...,"2024-02-21 08:45:55 GMT","Not available","/outlook.office365.com/Drafts","2ca80274-3db1-4b8a-8b17-7ed5515b837d",CrypticWilds.000,thescout@skiff.com;,Yes,
+Drafts,sonyamacoit@outlook.com;,...,"2024-02-21 08:50:55 GMT","Not available","/outlook.office365.com/Drafts","2ca80274-3db1-4b8a-8b17-7ed5515b837d",CrypticWilds.000,thescout@skiff.com;,Yes,
+Inbox,"account-security-noreply@accountprotection.microsoft.com;","Microsoft account security info was added","2024-01-03 08:17:54 GMT","Not available","/outlook.office365.com/Inbox","31b23724-de76-41a4-922f-d5939c9ba64f",CrypticWilds.000,sonyamacoit@outlook.com;,,"The following security info was recently added to the Microsoft account so**t@outlook.com:
+
+karl@vanderschyff.net
+
+If this was you, then you can safely ignore t..."
+Inbox,"account-security-noreply@accountprotection.microsoft.com;","Microsoft account security info verification","2024-01-03 08:17:55 GMT","Not available","/outlook.office365.com/Inbox","52ab54fc-b9d5-40af-b7d2-422c1a71b659",CrypticWilds.000,sonyamacoit@outlook.com;,,"You recently verified the security info on the Microsoft account so**t@outlook.com. This was a periodic security check which only happens if you haven't used a ..."
+Inbox,marteneleroux@proton.me;,"Re: Mission Logistics and Preliminary Analysis","2024-01-03 11:26:01 GMT","Not available","/outlook.office365.com/Inbox","4ca88026-bf18-4ff8-91bd-fd84f31866e1",CrypticWilds.000,sonyamacoit@outlook.com;,,"Sonya,
+
+Absolutely, I can review the satellite imagery, but need the coords. Can you send these to me?
+
+Sent with Proton Mail secure email.
+
+On Wednesday, 3 Jan..."
+Inbox,marteneleroux@proton.me;,"Re: Mission Logistics and Preliminary Analysis","2024-01-03 11:29:35 GMT","Not available","/outlook.office365.com/Inbox","4ca88026-bf18-4ff8-91bd-fd84f31866e1",CrypticWilds.000,sonyamacoit@outlook.com;,,"👍
+
+Sent with Proton Mail secure email.
+
+On Wednesday, 3 January 2024 at 11:28, Sonya Macoit <sonyamacoit@outlook.com> wrote:
+
+
+> Of course, here we go:
+> 
+> -1..."
+Inbox,marteneleroux@proton.me;,"Re: Mission Logistics and Preliminary Analysis","2024-01-03 11:37:40 GMT","Not available","/outlook.office365.com/Inbox","4ca88026-bf18-4ff8-91bd-fd84f31866e1",CrypticWilds.000,sonyamacoit@outlook.com;,,"I've reviewed the satellite imagery of the identified area and your insights are spot-on. Here are the proposed drone enhancements:
+1.Extended Battery Life: Upg..."
+Inbox,marteneleroux@proton.me;,"RE: copy of message to local talent","2024-01-03 11:59:18 GMT","Not available","/outlook.office365.com/Inbox","e4f87362-b35c-43b9-9ce6-bf68d36f0475",CrypticWilds.000,sonyamacoit@outlook.com;,,"Apologies Sonya. This is what I sent Victor (the local I was talking about)...
+
+Victor,
+
+Hope Africa is treating you well brother. I have a client who will need..."
+Inbox,"Microsoft@notificationmail.microsoft.com;","Get to know your OneDrive – How to back up your PC and mobile","2024-01-04 11:21:43 GMT","Not available","/outlook.office365.com/Inbox","0145768f-05d0-47cb-b970-08c0413be754",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,marteneleroux@proton.me;,"Fw: RE: Job opportunity","2024-01-04 11:25:58 GMT","Not available","/outlook.office365.com/Inbox","7dd536a7-fde8-4685-b980-6950e7f58075",CrypticWilds.000,sonyamacoit@outlook.com;,,"FYI
+
+When should we meet?
+
+Sent with [Proton Mail](https://proton.me/) secure email.
+
+------- Forwarded Message -------
+From: thescout@skiff.com <thescout@skiff..."
+Inbox,"ldonegal@wildlondon.org.uk;","Youth Programmes: Please Confirm Subscription","2024-01-05 11:22:05 GMT","Not available","/outlook.office365.com/Inbox","3138aa44-844a-4b55-ba7d-a8fa84cadb07",CrypticWilds.000,sonyamacoit@outlook.com;,,"** Please Confirm Subscription
+------------------------------------------------------------
+Yes, sign me up! (https://us15.mailchimp.com/mctx/clicks?url=https%3..."
+Inbox,"ldonegal@wildlondon.org.uk;","Youth Programmes: Subscription Confirmed","2024-01-05 11:22:42 GMT","Not available","/outlook.office365.com/Inbox","cd9712eb-b404-48f8-ada8-8c1c011997ef",CrypticWilds.000,sonyamacoit@outlook.com;,,"Thanks for signing up, you'll now stay in the loop about events and opportunities through Keeping it Wild available for young people in London.
+
+For your record..."
+Inbox,marteneleroux@proton.me;,"Re: poem if the day :)","2024-01-05 19:21:37 GMT","Not available","/outlook.office365.com/Inbox","38f0a401-ec29-47fa-851b-714c53130a0b",CrypticWilds.000,sonyamacoit@outlook.com;,,"Might be worth taking this into consideration.
+Also consider:
+
+In forests deep, where echoes ring,
+A stealthy dance, a secret fling.
+Through whispering leaves, ..."
+Inbox,thescout@skiff.com;,"RE: Sonya Macoit shared the folder ""mission specs"" with you","2024-01-08 08:39:24 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"👍		On Mon, 08 Jan 2024 08:36:06 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:Sonya Macoit shared a folder with youI thought it might be easier to work using ..."
+Inbox,education@ted.com;,"How to use a comma","2024-01-08 16:38:52 GMT","Not available","/outlook.office365.com/Inbox","6c4cca8a-16f4-41f8-8f41-c8212741c37b",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"RE: Sonya Macoit shared the folder ""mission specs"" with you","2024-01-09 07:34:34 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"Martene tells me that you also like poetry...		Beneath the sun's embrace, where stories unfold, In a realm of savannas and tales yet untold. Through ancient whi..."
+Inbox,education@ted.com;,"The complicated sex lives of pandas","2024-01-09 16:15:05 GMT","Not available","/outlook.office365.com/Inbox","2aecb729-973e-4ec2-8bed-24912049941a",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,marteneleroux@proton.me;,"RE: Drone surveillance and permits","2024-01-11 09:41:14 GMT","Not available","/outlook.office365.com/Inbox","786d4b8e-dfce-453d-89b4-7b3c350ba37c",CrypticWilds.000,sonyamacoit@outlook.com;,,"Sonya, you are right about the bullet list, but we should not forget about the airspace restrictions and permits. We should definitely avoid attention in this r..."
+Inbox,education@ted.com;,"Why is rice so popular?","2024-01-12 16:09:00 GMT","Not available","/outlook.office365.com/Inbox","ddd6acd2-385a-4d30-a020-9ea01b8c802c",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"RE: Fwd: Drone surveillance and permits - now obtained","2024-01-15 11:23:36 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"Dear Sonya and Martene,		I trust this email finds you both in high spirits. The permits are finalized, and the drones (x2 DJI Mavic 3 Pro) are ready to be order..."
+Inbox,thescout@skiff.com;,"Re: Fwd: Drone surveillance and permits - now obtained","2024-01-16 11:22:32 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"That sounds good as its a Sunday. Given that you are arriving by air its probably easier and safer to meet at the Crowne Plaza. What time is your flight arrivin..."
+Inbox,education@ted.com;,"How much would it cost to buy the ocean?","2024-01-16 16:16:02 GMT","Not available","/outlook.office365.com/Inbox","0dc7438e-6f89-4c63-a070-46c00bdf5c72",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,education@ted.com;,"History vs. Egypt’s ""most powerful"" pharaoh","2024-01-18 16:24:05 GMT","Not available","/outlook.office365.com/Inbox","3c0077e4-84b5-4e92-9cd2-b39fa413c598",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"Re: Visit to Nairobi","2024-01-19 08:23:46 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"This is short notice but I can meet you there. We should have a team meeting on Tuesday morning then I can show you and Martene the equipment.		@Martene, where ..."
+Inbox,marteneleroux@proton.me;,"Re: Visit to Nairobi - yes, but will cost more","2024-01-19 08:29:08 GMT","Not available","/outlook.office365.com/Inbox","3fb07671-9a5a-4272-9e9c-501c243d1383",CrypticWilds.000,thescout@skiff.com;,,"I am not too far and can be there on Tuesday, but that will increase my fee. Is this ok?
+
+Sent with [Proton Mail](https://proton.me/) secure email.
+
+On Friday, ..."
+Inbox,thescout@skiff.com;,"Re: Visit to Nairobi - yes, but will cost more","2024-01-19 08:30:40 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,marteneleroux@proton.me;,,"Yes I think that will be ok given the objective. I will just up my fee as well :)		On Fri, 19 Jan 2024 08:29:27 GMT, Martene le Rouxmarteneleroux@proton.me wrot..."
+Inbox,thescout@skiff.com;,"Re: Visit to Nairobi - yes, but will cost more","2024-01-19 08:51:28 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Noted.		On Fri, 19 Jan 2024 08:50:55 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:Let's not get carried away with my budgets! Inform your additional local Vic..."
+Inbox,thescout@skiff.com;,"RE: Tuesday's meet","2024-01-19 09:14:21 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"Hello all,		See you all on Tuesday morning at the place we agreed upon during our call. Luna will join us - she is a drone operator.		Secured by Skiff Mail."
+Inbox,thescout@skiff.com;,"Re: Field testing - sheltered spot","2024-01-23 10:08:47 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"What about:		-1.3219782 (lat)	34.9261049 (long)		Just under 2000m elevation so not too high up for the drones. Nice area overlooking the escarpment if we fly a ..."
+Inbox,thescout@skiff.com;,"Re: Field testing - sheltered spot","2024-01-23 10:15:20 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",Yes,"How about this?			On Tue, 23 Jan 2024 10:12:30 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:I am not a techie Victor so please send it to me in a single-line ..."
+Inbox,thescout@skiff.com;,"Re: Field testing - sheltered spot","2024-01-23 10:22:40 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Sounds good. Martene may have to leave earlier than the 25th, but the rest of us will be there. Remember the sunscreen :)			On Tue, 23 Jan 2024 10:21:13 GMT, So..."
+Inbox,thescout@skiff.com;,"Key to success","2024-01-23 10:41:44 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Bitterbessie dagbreek bitterbessie son sê my waar kom die mawer vandaan	Hier waar my hart deurboor word deur 'n ander hart sê my waar kom die donderweer vandaan..."
+Inbox,education@ted.com;,"How to know if you're being selfish (and whether or not that's bad)","2024-01-23 16:57:56 GMT","Not available","/outlook.office365.com/Inbox","0d677100-ecb2-47fb-9010-6f5c475ff067",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,education@ted.com;,"The case for reading Virginia Woolf","2024-01-24 16:34:59 GMT","Not available","/outlook.office365.com/Inbox","34feb0f6-77a6-4220-94a0-45f8a786425b",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,education@ted.com;,"Would you raise the baby that ate your siblings?","2024-01-25 16:15:48 GMT","Not available","/outlook.office365.com/Inbox","35182e27-50a1-4302-a58c-d487fc0b1e95",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,marteneleroux@proton.me;,"RE: Some pictures I took","2024-01-26 09:03:21 GMT","Not available","/outlook.office365.com/Inbox","f18efab2-9c1d-43d8-9c2b-c76bc9102a8f",CrypticWilds.000,"sonyamacoit@outlook.com; thescout@skiff.com;",Yes,"Here are the pictures I managed to take when we were getting the drones ready to fly. Lets keep this amongst ourselves please.
+
+Sent with [Proton Mail](https://..."
+Inbox,education@ted.com;,"Van Gogh's mathematical mystery","2024-01-26 16:38:37 GMT","Not available","/outlook.office365.com/Inbox","acabf0aa-9c83-4954-839e-b713047135ea",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,education@ted.com;,"The real reason dodo birds went extinct","2024-01-30 16:50:49 GMT","Not available","/outlook.office365.com/Inbox","7703213c-6126-41e1-a539-8b7ae545b88a",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,"ldonegal@wildlondon.org.uk;","Keeping it Wild: Happy 2024, let's get outdoors🌿","2024-01-31 19:00:01 GMT","Not available","/outlook.office365.com/Inbox","2733efe6-0c89-4899-815d-e16e4aa528f5",CrypticWilds.000,sonyamacoit@outlook.com;,,"Find out what's going on January and February for you to get involved in!
+
+View this email in your browser (https://mailchi.mp/wildlondon/ways-to-connect-with-n..."
+Inbox,education@ted.com;,"How does alcohol cause blackouts?","2024-02-01 16:48:58 GMT","Not available","/outlook.office365.com/Inbox","53a05f8f-285e-41c1-85ec-0d516809edba",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,education@ted.com;,"Who decides what art means?","2024-02-02 17:31:47 GMT","Not available","/outlook.office365.com/Inbox","0c68ffbf-9de0-4857-887a-15974df96af4",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,education@ted.com;,"The real reason dodo birds went extinct","2024-02-03 16:10:50 GMT","Not available","/outlook.office365.com/Inbox","7703213c-6126-41e1-a539-8b7ae545b88a",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,marteneleroux@proton.me;,"Re: Mission Prep","2024-02-05 08:07:32 GMT","Not available","/outlook.office365.com/Inbox","482f2743-bd82-4225-82d7-dac9fe937b09",CrypticWilds.000,sonyamacoit@outlook.com;,,"Thank you - all ok from my side see you at alpha.
+
+
+
+
+Sent with Proton Mail secure email.
+
+On Monday, 5 February 2024 at 08:06, Sonya Macoit <sonyamacoit@outloo..."
+Inbox,thescout@skiff.com;,"Re: Meeting at 10 am","2024-02-05 08:30:47 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Sorry for only replying now - was in the veld for a few days. I will discuss they key to success with you tomorrow at 10 am. We may have a tail. Other than that..."
+Inbox,education@ted.com;,"How does heart transplant surgery work?","2024-02-05 17:33:07 GMT","Not available","/outlook.office365.com/Inbox","4ac23442-a235-4874-b8d8-8ef17696f05a",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"RE: what to do next?","2024-02-06 10:23:13 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"This is disheartening as we have not even started the hunt. Let me think about it for a while, but these are limited to the drones so if we scale that down a bi..."
+Inbox,education@ted.com;,"Why does this flower smell like a dead body?","2024-02-06 16:18:57 GMT","Not available","/outlook.office365.com/Inbox","5feff3ab-8fe9-45dd-ba24-cc9d838b4b09",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,"digitalcameraworld@smartbrief.com;","How can a photo be better than 395,000? What is HyperSmooth Pro?","2024-02-06 17:13:50 GMT","Not available","/outlook.office365.com/Inbox","43b311a6-82aa-421a-9d56-aa1fa3864754",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 6, 2024
+https://r.smartbrief.com/resp/rGuaCWjfwLDzeOwzCigyfIBWcNnvuv
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Picked from 395,000: Nati..."
+Inbox,"digitalcameraworld@smartbrief.com;","New Nikon firmware for the Z8 brings some major changes","2024-02-07 17:20:44 GMT","Not available","/outlook.office365.com/Inbox","0d771886-9348-4e67-a652-053f78f742eb",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 7, 2024
+https://r.smartbrief.com/resp/rGzwCWjfwLDzfDbzCigyfIBWcNRmDe
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* New Ring doorbell brings ..."
+Inbox,thescout@skiff.com;,"RE: Next mission date","2024-02-08 12:38:39 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Sounds lekker. I use an EOS as well. See you Saturday.		On Thu, 08 Feb 2024 12:36:50 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:Let's proceed and these hunt..."
+Inbox,education@ted.com;,"Is this the perfect city?","2024-02-08 17:01:30 GMT","Not available","/outlook.office365.com/Inbox","4798b067-62f6-4379-b816-0ef48593eb06",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"Some poetry","2024-02-08 17:05:45 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Certainly! Here's a South African-inspired poem with a focus on the environment:	In the veld where whispers weave,	A tale of nature, we must believe.	Beneath th..."
+Inbox,thescout@skiff.com;,"digital poet?","2024-02-08 17:07:54 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"In the circuitry of silicon minds,	Where binary whispers intertwine,	Artificial echoes of the digital sea,	A symphony composed by silicon and key.	Lines of code..."
+Inbox,"digitalcameraworld@smartbrief.com;","Nikon introduces NX Tether so you can tether for free","2024-02-08 17:07:42 GMT","Not available","/outlook.office365.com/Inbox","96e65a94-292a-4350-a5da-08b7935ef31d",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 8, 2024
+https://r.smartbrief.com/resp/rHeiCWjfwLDzfUuVCigyfIBWcNLlzK
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Casey Nesitat: ""Vision Pr..."
+Inbox,thescout@skiff.com;,"Re: digital poet?","2024-02-09 09:20:06 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Ok. Things are heating up though. We need to prepare an alternate.		On Fri, 09 Feb 2024 09:16:48 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:Very nice Victor..."
+Inbox,"digitalcameraworld@smartbrief.com;","Fujifilm announced a $230 million increase in revenue thanks to spike in sales","2024-02-09 17:24:07 GMT","Not available","/outlook.office365.com/Inbox","ad2a84b5-5cb7-423a-8cbb-b46e17f583ba",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 9, 2024
+https://r.smartbrief.com/resp/rHjXCWjfwLDzgncjCigyfIBWcNomwx
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Sony continues to update ..."
+Inbox,education@ted.com;,"Is this the perfect city?","2024-02-10 16:10:41 GMT","Not available","/outlook.office365.com/Inbox","4798b067-62f6-4379-b816-0ef48593eb06",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"RE: tomorrow","2024-02-12 07:28:19 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"I don't have time to research the security of things as I am prepping for animals on the list. See you tomorrow at the usual meeting place. We will travel to be..."
+Inbox,thescout@skiff.com;,"Re: tomorrow","2024-02-12 07:35:16 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Can't go anywhere without those essentials :)		On Mon, 12 Feb 2024 07:29:13 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:That's quite a while. Don't forget th..."
+Inbox,"digitalcameraworld@smartbrief.com;","Canon holds onto the number one spot as mirrorless camera brand in the US","2024-02-12 17:35:43 GMT","Not available","/outlook.office365.com/Inbox","042ccbf5-9898-48eb-b48f-14b97b53d21f",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 12, 2024
+https://r.smartbrief.com/resp/rHpGCWjfwLDzgCvDCigyfIBWcNoOCF
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Canon retains its status..."
+Inbox,"digitalcameraworld@smartbrief.com;","24 years ago the first camera phone was released - now life in unimaginable without them","2024-02-13 16:46:20 GMT","Not available","/outlook.office365.com/Inbox","e1a13ca1-28aa-42ea-8c4c-b66b92e29a35",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 13, 2024
+https://r.smartbrief.com/resp/rHuLCWjfwLDzgQmqCigyfIBWcNEBoh
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* This is the most impress..."
+Inbox,education@ted.com;,"The god who wanted to rule the seas","2024-02-13 16:49:05 GMT","Not available","/outlook.office365.com/Inbox","c97220f9-ef56-46b0-98fa-45465af85dd0",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"RE: the lions","2024-02-14 07:24:44 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"i agree. also, did not see anyone.		On Wed, 14 Feb 2024 07:21:45 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:This was an incredible hunt and camera's worked ..."
+Inbox,marteneleroux@proton.me;,"Re: the lions","2024-02-14 07:26:04 GMT","Not available","/outlook.office365.com/Inbox","a89b58ea-2580-4d60-aa0d-a0eb82d163ca",CrypticWilds.000,sonyamacoit@outlook.com;,,"neither did i. lets hope charlie is as magnificent as beta.
+
+
+
+
+Sent with Proton Mail secure email.
+
+On Wednesday, 14 February 2024 at 07:21, Sonya Macoit <sony..."
+Inbox,thescout@skiff.com;,"Re: the lions","2024-02-14 07:30:57 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"ok. let me tell you what i think by the end of the week.		On Wed, 14 Feb 2024 07:30:06 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:do you agree with my asses..."
+Inbox,"digitalcameraworld@smartbrief.com;","Selfie cameras in space, new Viltrox lens announcements, and a triple-stacked Canon sensor all in today's Digital Camera World round up!","2024-02-14 18:04:38 GMT","Not available","/outlook.office365.com/Inbox","fb1971e9-3e12-4263-af97-73dfa360daad",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 14, 2024
+https://r.smartbrief.com/resp/rIaoCWjfwLDzhktACigyfIBWcNZESi
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* The next moon landing co..."
+Inbox,"digitalcameraworld@smartbrief.com;","Annie Leibovitz x IKEA, a CP+ 2024 preview, and new lens announcments from Voigtlander and Laowa all feature in today's DCW round up!","2024-02-15 18:04:57 GMT","Not available","/outlook.office365.com/Inbox","e01eac36-5e9e-4224-92e4-805ac0105eda",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 15, 2024
+https://r.smartbrief.com/resp/rIghCWjfwLDzhAhKCigyfIBWcNBNoD
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Annie Leibovitz teams up..."
+Inbox,"OneDrive@infomail.microsoft.com;","Don’t forget to back up your devices","2024-02-15 21:18:01 GMT","Not available","/outlook.office365.com/Inbox","e321ff16-f554-405a-bb66-6da659f637f7",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,thescout@skiff.com;,"RE: Wonderful but close","2024-02-16 07:17:57 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"I suggest using:		In the realm where secrets twine,	Encryption whispers in the code's design.	A dance of bits, a digital ballet,	In the cipher's grip, messages ..."
+Inbox,thescout@skiff.com;,"Re: Wonderful but close","2024-02-16 07:23:02 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Let's try two more times max and then everything has to change. Let's send coordinates via phone at least? Do you speak another language?		On Fri, 16 Feb 2024 0..."
+Inbox,thescout@skiff.com;,"Re: Wonderful but close","2024-02-16 07:25:31 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Goed. Van nou af praat ons net die taal.		On Fri, 16 Feb 2024 07:24:45 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:Ok. I will wait for your coords. I gre up ..."
+Inbox,education@ted.com;,"What is imposter syndrome and how can you combat it?","2024-02-16 17:40:21 GMT","Not available","/outlook.office365.com/Inbox","69c6f4bc-fdae-4a9b-9f0d-c8390aef1249",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,"digitalcameraworld@smartbrief.com;","Laowa's first Af lens, a record-breaking phone, and the return of super 16mm - all in today's DCW round up!","2024-02-16 18:03:42 GMT","Not available","/outlook.office365.com/Inbox","92cf0c98-7744-41d1-a6f6-0cd9435254e4",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 16, 2024
+https://r.smartbrief.com/resp/rIknCWjfwLDzhMdsCigyfIBWcNAsEt
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Laowa marks its 10th bir..."
+Inbox,thescout@skiff.com;,"RE: securing our communications and new files","2024-02-19 09:32:00 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,"sonyamacoit@outlook.com; marteneleroux@proton.me;",,"generate keys and encrypt the new files using that. Copy some of the images somewhere else and dispose. I'm also not an expert, but you have to hurry up - I don..."
+Inbox,marteneleroux@proton.me;,"RE: securing our communications and new files","2024-02-19 09:32:43 GMT","Not available","/outlook.office365.com/Inbox","bfbc2c58-9a3d-4a5e-9d7e-14ab179cf55e",CrypticWilds.000,sonyamacoit@outlook.com;,,"This whole thing concerns me. I'm out.
+
+
+
+
+Sent with Proton Mail secure email.
+
+On Monday, 19 February 2024 at 09:28, Sonya Macoit <sonyamacoit@outlook.com> wro..."
+Inbox,thescout@skiff.com;,"Re: securing our communications and new files","2024-02-19 09:42:07 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Let him go. Its important work that someone has to do.		On Mon, 19 Feb 2024 09:40:05 GMT, Sonya Macoitsonyamacoit@outlook.com wrote:Our conservation efforts hav..."
+Inbox,"digitalcameraworld@smartbrief.com;","AI-generated videos, Hasselblad 907X & CFV 100C review, and our live blog to Fujifilm X Summit 2024 - all included in today's DCW newsletter","2024-02-19 18:02:02 GMT","Not available","/outlook.office365.com/Inbox","fb5fa511-3083-4ede-b28c-a05c4e735348",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 19, 2024
+https://r.smartbrief.com/resp/rIppCWjfwLDziynfCigyfIBWcNfbIL
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Sora's AI-generated vide..."
+Inbox,education@ted.com;,"The mystery of the lost sisters","2024-02-20 17:22:04 GMT","Not available","/outlook.office365.com/Inbox","1b68d30f-6439-4e24-bef4-0441abdc4cf5",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,"digitalcameraworld@smartbrief.com;","We review the freshly announced Fujifilm X100VI, take a look at Garden Photographer of the Year, and deep dive into a Sarah Moon exhibition that's not to be missed - all in today's DCW round up!","2024-02-20 18:06:39 GMT","Not available","/outlook.office365.com/Inbox","3449d6d4-5c6d-4e47-9c4f-3ff042d9f338",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 20, 2024
+https://r.smartbrief.com/resp/rIrFCWjfwLDziEbzCigyfIBWcNRVER
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* Fujifilm officially unve..."
+Inbox,thescout@skiff.com;,"Verstaan ons mekaar","2024-02-21 08:10:08 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,,"Kan jy dit lees?		Secured by Skiff Mail."
+Inbox,thescout@skiff.com;,"En nou?","2024-02-21 08:22:07 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,Yes,
+Inbox,thescout@skiff.com;,"nuwe inligting...","2024-02-21 08:26:36 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,Yes,
+Inbox,thescout@skiff.com;,"RE: ...","2024-02-21 08:56:48 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,Yes,"Dit maak sin. Ek sal die fotos hou by my. Ons moet nou beplan om te vlug. Daar is 'n lugballon in die Masai Mara. Kom ons ontmoet mekaar by die plaza en dan maa..."
+Inbox,thescout@skiff.com;,"RE: ...","2024-02-21 09:00:04 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,Yes,"Laat ek kies. Sien jou vanaand laat dan ry ons in the nag en kom more oggend daar uit.		On Wed, 21 Feb 2024 08:58:43 GMT, Sonya Macoitsonyamacoit@outlook.com wr..."
+Inbox,thescout@skiff.com;,"RE: ...","2024-02-21 09:13:36 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,Yes,"Sit die inligting op die BitLocker To Go usb disk.		The destination will be Serena Airstrip HK0A		On Wed, 21 Feb 2024 09:01:29 GMT, Sonya Macoitsonyamacoit@outl..."
+Inbox,thescout@skiff.com;,"RE: ...","2024-02-21 09:14:49 GMT","Not available","/outlook.office365.com/Inbox","3b342d45-c994-4861-bdf3-3e2f0643abac",CrypticWilds.000,sonyamacoit@outlook.com;,Yes,"They have compromised my email Sonya. I quite sure of it. I will send you the new location by text. Save it on the flash drive.		On Wed, 21 Feb 2024 09:13:29 GM..."
+Inbox,education@ted.com;,"Learn more How does ultrasound work?","2024-02-21 16:29:01 GMT","Not available","/outlook.office365.com/Inbox","7edc0b20-8b83-4b2b-9d92-78d03c8875f5",CrypticWilds.000,sonyamacoit@outlook.com;,,
+Inbox,"digitalcameraworld@smartbrief.com;","Two new Sigma lens announcements, a potential ban on DJI drones, and the greatest underwater photography - all in today's DCW Newsletter","2024-02-21 18:08:43 GMT","Not available","/outlook.office365.com/Inbox","5fbba15a-446f-49ef-a528-2f2e0a6f8a17",CrypticWilds.000,sonyamacoit@outlook.com;,,"Digital Camera World
+February 21, 2024
+https://r.smartbrief.com/resp/rIxDCWjfwLDziUbSCigyfIBWcNUpJZ
+
+
+		TODAY'S HEADLINES
+	
+TOP STORY
+* The Pixii rangefinder is..."
+Sent,sonyamacoit@outlook.com;,"Mission Logistics and Preliminary Analysis","2024-01-03 11:17:22 GMT","Not available","/outlook.office365.com/Sent","ae6ca0f4-65df-4cc7-983d-b666bc203548",CrypticWilds.000,marteneleroux@proton.me;,,"Hi Martene,
+
+I trust this message finds you well. Let's delve into the initial logistics for our upcoming mission.
+The satellite imagery analysis has revealed p..."
+Sent,sonyamacoit@outlook.com;,"Re: Mission Logistics and Preliminary Analysis","2024-01-03 11:28:18 GMT","Not available","/outlook.office365.com/Sent","ae6ca0f4-65df-4cc7-983d-b666bc203548",CrypticWilds.000,marteneleroux@proton.me;,,"Of course, here we go:
+
+-1.4604042 degrees latitude
+35.2205633 degrees longitude
+
+On 03/01/2024 11:26, Martene le Roux wrote:
+> Sonya,
+>
+> Absolutely, I can rev..."
+Sent,sonyamacoit@outlook.com;,"Re: Fw: RE: Job opportunity","2024-01-04 11:28:57 GMT","Not available","/outlook.office365.com/Sent","ff4123d2-240c-44b6-9601-686d55f6e805",CrypticWilds.000,marteneleroux@proton.me;,,"Let me first look at some of these drones. Will send you a mail soon.
+
+On 04/01/2024 11:25, Martene le Roux wrote:
+> FYI
+>
+> When should we meet?
+>
+> Sent with ..."
+Sent,sonyamacoit@outlook.com;,"Something to consider when planning","2024-01-05 11:18:00 GMT","Not available","/outlook.office365.com/Sent","873655aa-2d64-49c5-9ad3-c47e249df917",CrypticWilds.000,marteneleroux@proton.me;,Yes,"What do you think?
+
+-- 
+----
+Sonya Macoit
+Environmental Assessments Lead
+Macoit Industries"
+Sent,sonyamacoit@outlook.com;,"RE: Additional thoughts on drone surveillance","2024-01-08 07:57:13 GMT","Not available","/outlook.office365.com/Sent","7a203edd-7517-4360-8121-954192f867a6",CrypticWilds.000,marteneleroux@proton.me;,,"Hi Martene,
+
+The initial drone test results we discussed over the weekend seem 
+promising. However, I've identified a few areas where I think we can 
+improve th..."
+Sent,sonyamacoit@outlook.com;,"Re: Ah...but what about this one","2024-01-08 08:19:12 GMT","Not available","/outlook.office365.com/Sent","11a01c80-76ff-491a-8e22-486108593de0",CrypticWilds.000,marteneleroux@proton.me;,,"Don't forget:
+
+In nature's embrace, where life takes its stand,
+A steward's duty, a guardian's hand.
+Through ecosystems vast, a pledge to keep,
+A promise held, ..."
+Sent,sonyamacoit@outlook.com;,"Fwd: Drone surveillance and permits","2024-01-11 09:43:44 GMT","Not available","/outlook.office365.com/Sent","85ade9c7-9bc5-4fdd-8d43-57333ec59006",CrypticWilds.000,thescout@skiff.com;,,"Hi Victor
+
+I don't have time to study these in a lot of detail, but it seems that 
+the celing is 400 feet. Is this correct and can you source the permit?
+
+
+
+---..."
+Sent,sonyamacoit@outlook.com;,"Re: Fwd: Drone surveillance and permits - now obtained","2024-01-16 11:19:00 GMT","Not available","/outlook.office365.com/Sent","85ade9c7-9bc5-4fdd-8d43-57333ec59006",CrypticWilds.000,thescout@skiff.com;,,"I was thinking of the 28th of January as that is a bit cheaper. Will 
+this work for you? Awaiting location in Nairobi.
+
+On 15/01/2024 11:23, thescout@skiff.com ..."
+Sent,sonyamacoit@outlook.com;,"Re: Visit to Nairobi","2024-01-17 12:57:16 GMT","Not available","/outlook.office365.com/Sent","85ade9c7-9bc5-4fdd-8d43-57333ec59006",CrypticWilds.000,thescout@skiff.com;,,"I actually think we should move everything up one week so that th 
+testing can be done by then. Things need to be documented and images 
+exchanged for future re..."
+Sent,sonyamacoit@outlook.com;,"Re: Visit to Nairobi - picking a site","2024-01-19 08:26:30 GMT","Not available","/outlook.office365.com/Sent","85ade9c7-9bc5-4fdd-8d43-57333ec59006",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"Good to hear. I think one more would be ok, but that would be the limit 
+in my opinion. I am bringing my camera to take some photos of the 
+equipment and maybe ..."
+Sent,sonyamacoit@outlook.com;,"Re: Visit to Nairobi - yes, but will cost more","2024-01-19 08:51:01 GMT","Not available","/outlook.office365.com/Sent","d257c5c1-06c8-4064-adff-bf928500ac92",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"Let's not get carried away with my budgets! Inform your additional local 
+Victor, but thats the limit.
+
+On 19/01/2024 08:30, thescout@skiff.com wrote:
+>
+> Yes I..."
+Sent,sonyamacoit@outlook.com;,"Re: Field testing","2024-01-23 10:00:07 GMT","Not available","/outlook.office365.com/Sent","db668ee1-a192-4f83-8adc-75c518fc09ec",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"Hi all,
+
+Thank you for the meet this morning and the equipment looks great. I 
+guess at this point, we need to go ahead with the testing phase. Luna, I 
+will le..."
+Sent,sonyamacoit@outlook.com;,"Re: Field testing - sheltered spot","2024-01-23 10:12:19 GMT","Not available","/outlook.office365.com/Sent","db668ee1-a192-4f83-8adc-75c518fc09ec",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"I am not a techie Victor so please send it to me in a single-line format 
+so I can search on Google Earth.
+
+On 23/01/2024 10:08, thescout@skiff.com wrote:
+>
+> W..."
+Sent,sonyamacoit@outlook.com;,"Re: Field testing - sheltered spot","2024-01-23 10:21:08 GMT","Not available","/outlook.office365.com/Sent","db668ee1-a192-4f83-8adc-75c518fc09ec",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",Yes,"After some more fiddling I got it to search using that. The spot looks 
+ok to me so I have added it to the rest of the KML. Let's meet at the 
+plaza same time t..."
+Sent,sonyamacoit@outlook.com;,"Re: Field testing - sheltered spot","2024-01-23 10:23:54 GMT","Not available","/outlook.office365.com/Sent","db668ee1-a192-4f83-8adc-75c518fc09ec",CrypticWilds.000,thescout@skiff.com;,,"Ah sunscreen and glasses😎
+
+On 23/01/2024 10:22, thescout@skiff.com wrote:
+>
+> Sounds good. Martene may have to leave earlier than the 25th, but the 
+> rest of ..."
+Sent,sonyamacoit@outlook.com;,"Re: Key to success","2024-01-24 13:47:35 GMT","Not available","/outlook.office365.com/Sent","a948cee5-12af-4c5a-a101-11304c9c5208",CrypticWilds.000,thescout@skiff.com;,,"What is this about Victor?
+
+On 23/01/2024 10:41, thescout@skiff.com wrote:
+>
+> Bitterbessie dagbreek bitterbessie son sê my waar kom die mawer vandaan
+>
+> Hier ..."
+Sent,sonyamacoit@outlook.com;,"Re: Some pictures I took - another of the group","2024-01-26 09:21:04 GMT","Not available","/outlook.office365.com/Sent","2398c3e4-d39f-45d8-a71b-0982043cfa78",CrypticWilds.000,"marteneleroux@proton.me; thescout@skiff.com;",Yes,"And I took this picture of the group. Used a timer if you're wondering 
+how I did it 🙂
+
+On 26/01/2024 09:03, Martene le Roux wrote:
+> Here are the pictures I m..."
+Sent,sonyamacoit@outlook.com;,"RE: contract pictures","2024-01-26 09:23:32 GMT","Not available","/outlook.office365.com/Sent","c9e2cfe5-d4f9-4aba-91fc-e86d97e1df6f",CrypticWilds.000,thescout@skiff.com;,Yes,"just in case I also took some pictures of the contracts and paperwork. 
+These are not adequate and I need you to send me the physical copies please.
+
+-- 
+----
+S..."
+Sent,sonyamacoit@outlook.com;,"Mission Prep","2024-02-05 08:06:04 GMT","Not available","/outlook.office365.com/Sent","8874d64a-978d-4b5f-b352-0121c1889784",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"We're nearing the mission date, and it's crucial that we finalize all 
+preparations. Please review the agreed checklist and make sure 
+everything is in order. W..."
+Sent,sonyamacoit@outlook.com;,"RE: Results of first scout at alpha","2024-02-06 10:19:12 GMT","Not available","/outlook.office365.com/Sent","52cad26b-d559-45ed-bde0-83722ae0ed33",CrypticWilds.000,"marteneleroux@proton.me; thescout@skiff.com; lunavanderschyff@outlook.com;",Yes,"That went quite well and the visuals are very good Luna. Focusing on 
+Elephants for this first mission makes sense. I have saved the images on 
+our OneDrive and..."
+Sent,sonyamacoit@outlook.com;,"what to do next?","2024-02-06 10:20:58 GMT","Not available","/outlook.office365.com/Sent","f36b19b5-4941-4dd1-a667-aa723216dafc",CrypticWilds.000,thescout@skiff.com;,,"Given the tail and unwanted attention, what do you suggest?
+
+-- 
+----
+Sonya Macoit
+Environmental Assessments Lead
+Macoit Industries"
+Sent,sonyamacoit@outlook.com;,"Re: what to do next?","2024-02-06 10:31:39 GMT","Not available","/outlook.office365.com/Sent","f36b19b5-4941-4dd1-a667-aa723216dafc",CrypticWilds.000,thescout@skiff.com;,,"Ok. Let go ahead as planned and use a camera from now on.
+
+On 06/02/2024 10:23, thescout@skiff.com wrote:
+>
+> This is disheartening as we have not even started ..."
+Sent,sonyamacoit@outlook.com;,"Next mission date","2024-02-08 12:36:51 GMT","Not available","/outlook.office365.com/Sent","a124fc9a-ba6a-406d-a2fe-b47faec9e61c",CrypticWilds.000,thescout@skiff.com;,,"Let's proceed and these hunts done as soon as possible. I have purchased 
+a Canon EOS R5 and will that going forward. Not sure what you've got. I 
+am still on t..."
+Sent,sonyamacoit@outlook.com;,"Re: digital poet?","2024-02-09 09:16:42 GMT","Not available","/outlook.office365.com/Sent","f5f6b9ab-384b-4909-9c86-9c16f21ffdd3",CrypticWilds.000,thescout@skiff.com;,Yes,"Very nice Victor. Consider the attached our list. I will leave it up to 
+you if you wish to involve the others.
+
+On 08/02/2024 17:07, thescout@skiff.com wrote:
+..."
+Sent,sonyamacoit@outlook.com;,tomorrow,"2024-02-12 07:22:48 GMT","Not available","/outlook.office365.com/Sent","74323ebc-2bcf-4dde-8335-099dde66e652",CrypticWilds.000,thescout@skiff.com;,,"I am looking forward to getting through thst list Victor. Remember, we 
+are following the coordinates starting with beta. Please ensure the 
+vehicle has enough ..."
+Sent,sonyamacoit@outlook.com;,"Re: tomorrow","2024-02-12 07:29:20 GMT","Not available","/outlook.office365.com/Sent","74323ebc-2bcf-4dde-8335-099dde66e652",CrypticWilds.000,thescout@skiff.com;,,"That's quite a while. Don't forget the biltong🙂
+
+On 12/02/2024 07:28, thescout@skiff.com wrote:
+>
+> I don't have time to research the security of things as I a..."
+Sent,sonyamacoit@outlook.com;,"the lions","2024-02-14 07:21:39 GMT","Not available","/outlook.office365.com/Sent","893b93f4-5e56-46e6-92ec-db2a7bb24c9c",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"This was an incredible hunt and camera's worked much better than the 
+drones. Moving on to charlie.
+
+Did you guys see anybody following or noticing us?
+
+-- 
+---..."
+Sent,sonyamacoit@outlook.com;,"Re: the lions","2024-02-14 07:30:01 GMT","Not available","/outlook.office365.com/Sent","893b93f4-5e56-46e6-92ec-db2a7bb24c9c",CrypticWilds.000,thescout@skiff.com;,,"do you agree with my assessment?
+
+In shadows cast by moonlit grace,
+A figure dons a cloak of lace.
+A dance of words, a silent stage,
+The double agent, crafty sa..."
+Sent,sonyamacoit@outlook.com;,"Wonderful but close","2024-02-16 07:15:41 GMT","Not available","/outlook.office365.com/Sent","f2cf1dc8-efc3-4c31-bd76-5e8eb7c0a28b",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"These last few days we have been able to get wonderful material, but 
+that last one with the Giraffe was close. Someone is definately 
+following us now. Victor,..."
+Sent,sonyamacoit@outlook.com;,"Re: Wonderful but close","2024-02-16 07:20:52 GMT","Not available","/outlook.office365.com/Sent","f2cf1dc8-efc3-4c31-bd76-5e8eb7c0a28b",CrypticWilds.000,thescout@skiff.com;,,"Ok. Remember, I'm not that technical, but will try my best. We still 
+have some business left to conclude at the last waypoints. Should we go 
+out one or two mo..."
+Sent,sonyamacoit@outlook.com;,"Re: Wonderful but close","2024-02-16 07:24:44 GMT","Not available","/outlook.office365.com/Sent","f2cf1dc8-efc3-4c31-bd76-5e8eb7c0a28b",CrypticWilds.000,thescout@skiff.com;,,"Ok. I will wait for your coords. I gre up in the south so yes ek praat 
+die taal.
+
+On 16/02/2024 07:23, thescout@skiff.com wrote:
+>
+> Let's try two more times m..."
+Sent,sonyamacoit@outlook.com;,"RE: securing our communications and new files","2024-02-19 09:28:23 GMT","Not available","/outlook.office365.com/Sent","d9dd57aa-d776-490e-92e8-e8b1f6317358",CrypticWilds.000,"thescout@skiff.com; marteneleroux@proton.me;",,"I think we said we will be discussing this next? I have placed all the 
+photos of our environmental exploration on the c: drive, but we were 
+noticed so now eve..."
+Sent,sonyamacoit@outlook.com;,"Re: securing our communications and new files","2024-02-19 09:40:07 GMT","Not available","/outlook.office365.com/Sent","d9dd57aa-d776-490e-92e8-e8b1f6317358",CrypticWilds.000,thescout@skiff.com;,,"Our conservation efforts have clearly caused more problems than we hoped 
+for. How is this possible? Will let you know what I have done when its done.
+
+On 19/02..."
+Sent,sonyamacoit@outlook.com;,encryption,"2024-02-20 11:33:17 GMT","Not available","/outlook.office365.com/Sent","2b7de00b-dd3a-4ea4-997b-5fde26133841",CrypticWilds.000,thescout@skiff.com;,,"I have been encrypting everything Victor, but some files have not been 
+placed on the pics drive. See my public key below:
+
+-----BEGIN PGP PUBLIC KEY BLOCK-----..."
+Sent,sonyamacoit@outlook.com;,"Re: Verstaan ons mekaar","2024-02-21 08:13:06 GMT","Not available","/outlook.office365.com/Sent","2d4e048c-a521-4967-87e6-4ac1cb4f6e42",CrypticWilds.000,thescout@skiff.com;,,"Ek kan maar ek dink nie dit werk nie.
+
+On 21/02/2024 08:10, thescout@skiff.com wrote:
+>
+> Kan jy dit lees?
+>
+>
+> Secured by Skiff Mail <https://skiff.com/mail>...."
+Sent,sonyamacoit@outlook.com;,...,"2024-02-21 08:24:18 GMT","Not available","/outlook.office365.com/Sent","ba803b76-4ddd-4c5f-8a24-5faaccfd4c42",CrypticWilds.000,thescout@skiff.com;,Yes,
+Sent,sonyamacoit@outlook.com;,...,"2024-02-21 08:36:21 GMT","Not available","/outlook.office365.com/Sent","ba803b76-4ddd-4c5f-8a24-5faaccfd4c42",CrypticWilds.000,marteneleroux@proton.me;,Yes,
+Sent,sonyamacoit@outlook.com;,...,"2024-02-21 08:51:06 GMT","Not available","/outlook.office365.com/Sent","ba803b76-4ddd-4c5f-8a24-5faaccfd4c42",CrypticWilds.000,thescout@skiff.com;,Yes,
+Sent,sonyamacoit@outlook.com;,...,"2024-02-21 08:58:38 GMT","Not available","/outlook.office365.com/Sent","ba803b76-4ddd-4c5f-8a24-5faaccfd4c42",CrypticWilds.000,thescout@skiff.com;,Yes,
+Sent,sonyamacoit@outlook.com;,...,"2024-02-21 09:01:23 GMT","Not available","/outlook.office365.com/Sent","ba803b76-4ddd-4c5f-8a24-5faaccfd4c42",CrypticWilds.000,thescout@skiff.com;,Yes,
+Sent,sonyamacoit@outlook.com;,...,"2024-02-21 09:15:11 GMT","Not available","/outlook.office365.com/Sent","ba803b76-4ddd-4c5f-8a24-5faaccfd4c42",CrypticWilds.000,thescout@skiff.com;,Yes,
+Trash,"account-security-noreply@accountprotection.microsoft.com;","Microsoft account security info was added","2024-01-03 08:17:54 GMT","Not available","/outlook.office365.com/Trash","4868f8b7-013b-44b5-a2c5-0ef9b103530e",CrypticWilds.000,sonyamacoit@outlook.com;,,"The following security info was recently added to the Microsoft account so**t@outlook.com:
+
+karl@vanderschyff.net
+
+If this was you, then you can safely ignore t..."
+Trash,"account-security-noreply@accountprotection.microsoft.com;","Microsoft account security info verification","2024-01-03 08:17:55 GMT","Not available","/outlook.office365.com/Trash","2559806f-6f7b-4131-87c6-685cc5e60a0a",CrypticWilds.000,sonyamacoit@outlook.com;,,"You recently verified the security info on the Microsoft account so**t@outlook.com. This was a periodic security check which only happens if you haven't used a ..."

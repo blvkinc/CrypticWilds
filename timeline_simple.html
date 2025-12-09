@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptic Wilds Investigation - Simple Timeline</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #666;
+        }
+        
+        .screenshot-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .timeline-container {
+            max-width: 100%;
+            height: 100vh;
+            overflow-x: auto;
+            padding: 100px 50px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .timeline {
+            top: 50%;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-width: 4000px;
+            padding: 0 50px;
+        }
+        
+        /* Main horizontal line */
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #333;
+            transform: translateY(-50%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            width: 280px;
+            text-align: center;
+        }
+        
+        /* Vertical connector line */
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            background: #666;
+            transform: translateX(-50%);
+        }
+        
+        /* Top items - connector goes up */
+        .timeline-item.top::before {
+            bottom: 50%;
+            height: 120px;
+        }
+        
+        /* Bottom items - connector goes down */
+        .timeline-item.bottom::before {
+            top: 50%;
+            height: 120px;
+        }
+        
+        /* Dot on the main line */
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            border: 3px solid white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        /* Phase colors for dots */
+        .phase-1 .timeline-dot { background: #4CAF50; }
+        .phase-2 .timeline-dot { background: #2196F3; }
+        .phase-3 .timeline-dot { background: #FF9800; }
+        .phase-4 .timeline-dot { background: #F44336; }
+        
+        /* Content box */
+        .timeline-content {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 280px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+        
+        .timeline-item.top .timeline-content {
+            bottom: calc(50% + 130px);
+        }
+        
+        .timeline-item.bottom .timeline-content {
+            top: calc(50% + 130px);
+        }
+        
+        .timeline-date {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #1e3c72;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .timeline-title {
+            font-size: 0.95em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        
+        .timeline-text {
+            font-size: 0.85em;
+            line-height: 1.5;
+            color: #666;
+            max-height: 150px;
+            overflow: hidden;
+        }
+        
+        /* Phase labels */
+        .phase-label {
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        
+        .phase-label.phase-1 { background: #4CAF50; top: -60px; }
+        .phase-label.phase-2 { background: #2196F3; top: -60px; }
+        .phase-label.phase-3 { background: #FF9800; top: -60px; }
+        .phase-label.phase-4 { background: #F44336; top: -60px; }
+    </style>
+</head>
+<body>
+    <button class="screenshot-btn" onclick="captureTimeline()">📸 Capture Timeline</button>
+    
+    <div class="header">
+        <h1>🔍 Cryptic Wilds Investigation</h1>
+        <div class="subtitle">Forensic Timeline of User "Sonya Macoit"</div>
+    </div>
+    
+    <div class="timeline-container" id="timeline-container">
+        <div class="timeline">
+
+            <!-- Phase 1: Planning -->
+            <div class="timeline-item top phase-1">
+                <div class="phase-label phase-1">Phase 1: Planning</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Dec 15, 2023</div>
+                    <div class="timeline-title">Incident #1: Initial System Setup</div>
+                    <div class="timeline-text">System configuration with user account "Sonya" (admin privileges, "Password not required"). VMware Tools and Microsoft Outlook installed. After dormancy Dec 16-18, activity resumed Dec 19 with Windows Mail, Mozilla Thunderbird, and Google Earth reconnaissance of Southern/Eastern Africa regions.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Dec 19, 2023</div>
+                    <div class="timeline-title">Incident #2: Geographical Recon</div>
+                    <div class="timeline-text">Clear sequence from geographical reconnaissance to target identification. Focused on Maasai Mara, African bush elephant, hunting elephants research. Researched ballistics (.416 Magnum, .22 LR, .22 Hornet). Downloaded 2024-Wish-List-Trophy-Fees-with-Pics.pdf indicating financial preparation.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024</div>
+                    <div class="timeline-title">Incident #3: Target Identification</div>
+                    <div class="timeline-text">Deliberate preparation: drafted "Mission Logistics" email mentioning waypoints "Alpha to Charlie". Google Earth reconnaissance of Narok County, Kenya (Maasai Mara). Recruited drone pilot Martene le Roux and local scout Victor. Transmitted Waypoint Alpha coords (-1.4604042, 35.2205633).</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024</div>
+                    <div class="timeline-title">Incident #4: Mission Planning & Recruitment</div>
+                    <div class="timeline-text">OneDrive cloud storage setup. Researched Night Vision & Thermal Drones (DJI Enterprise). Downloaded DJI AeroScope guide (drone detection system). Installed DJI Assistant 2 For Aeroscope. Accessed areas of interest.png. Created cover identity: Wildlife Crime Scorecard, wildlife mailing lists, London Wildlife Trust, hunting ethics research.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 4, 2024</div>
+                    <div class="timeline-title">Incident #5: Counter-Surveillance Setup</div>
+                    <div class="timeline-text">Email to le Roux confirming drone testing results. Researched "How High Can A Drone Fly", drone laws in Kenya & South Africa. Comparative searches for Dropbox, OneDrive. Executed OneDriveSetup.exe for operational data handling infrastructure.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 8, 2024</div>
+                    <div class="timeline-title">Incident #6: Infrastructure & Drone Laws</div>
+                    <div class="timeline-text">Installed 7-Zip v23.01. Victor confirmed reviewing shared "mission specs". Searched "encryption using hidden messages in poetry" (steganography). Researched cryptography & digital forensics, HashKeeper, NSRL FAQ. Formalized shared workspace with Victor.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 9, 2024</div>
+                    <div class="timeline-title">Incident #7: Anti-Forensics & Data Sharing</div>
+                    <div class="timeline-text">Le Roux warned about Kenya drone laws. Delegated permit sourcing to Victor (400ft ceiling). Searched EDI to NBO flights. Installed complete network monitoring suite in <4 min: Wireshark, Npcap v.1.78, USBPcap v.1.5.4.0. Registry Editor run concurrently.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 11, 2024</div>
+                    <div class="timeline-title">Incident #8: Technical Surveillance Config</div>
+                    <div class="timeline-text">Victor confirmed permits finalized, DJI Mavic 3 Pro drones ready. User searched flight bookings <2 min later. Screenshot of logistics. Installed LibreOffice. Researched steganography for forensics. Crowne Plaza Nairobi as meeting point. Currency conversion: 45,000,000 KES to GBP. Geographical recon of Karen, Runda, Westlands.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 15, 2024</div>
+                    <div class="timeline-title">Incident #9: Logistics & Finance</div>
+                    <div class="timeline-text">Searched "sky tracker" (drone detection). Looked for EDI-NBO flights Jan 21-Feb 5. Email to Victor: "move everything up one week", revised arrival Jan 22 for faster "testing, documentation, images exchanged". Researched CITES elephant data, AWF Poaching Crisis. Team mobilization: Victor scheduled Jan 23 meeting, introduced Luna Vanderschyff. Financial renegotiations: le Roux & Victor fee increases. User set strict budget limits. Schedule shows "elephants done", 5 species Feb 10-19.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 17, 2024</div>
+                    <div class="timeline-title">Incident #10: Acceleration & Team Mobilization</div>
+                    <div class="timeline-text">Team meeting with Luna. User: "are there any reason to believe we are under surveillance?" Suggested "waypoint omega". Victor gave coords (-1.3219782, 34.9261049), ~2000m elevation. Google Earth recon of Waypoint Omega, plan to "trek our way there", deadline Jan 25. Victor sent Afrikaans poem "Bitterbessie Dagbreek". Jan 24: Downloaded steghide-0.5.1-win32.zip. Visited "Kim Philby's 11 Tips On How To Become A Double Agent". Asked Victor "What is this about?" Victor confirmed poem as secret signaling for suspected tail.</div>
+                </div>
+            </div>
+            
+            <!-- Phase 2: Execution -->
+            <div class="timeline-item top phase-2">
+                <div class="phase-label phase-2">Phase 2: Execution</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 23, 2024</div>
+                    <div class="timeline-title">Incident #11: Security Alert & Relocation</div>
+                    <div class="timeline-text">Le Roux sent drone prep photos with directive "Lets keep this amongst ourselves please". Files: closeupdrone1.jpg, closeupdrone2.jpg, techschecking1.jpg, techschecking2.jpg. User sent thegroup.jpg: "Used a timer if you're wondering how I did it". Email to Victor re contract pictures (dealdocs.jpg), found quality "not adequate", requested physical copies. Researched safari boots and hunting equipment. Jan 29: Document work with Chrome, LibreOffice, Adobe Acrobat.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 26, 2024</div>
+                    <div class="timeline-title">Incident #12: Documentation & Secrecy</div>
+                    <div class="timeline-text">Email "Mission Prep" to team: "finalize all preparations", "review agreed checklist", "everything is in order". Proposed 10:00 GMT meeting for "last-minute concerns". Le Roux acknowledged. Searched "hardening a Windows 11 machine to counter digital forensics". Opened MSFT-Windows11-Security-bookSept2023.pdf (80-page guide, 8.9 MB) - premeditated attempt to protect system against forensic examination.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 5, 2024</div>
+                    <div class="timeline-title">Incident #13: Operational Coordination</div>
+                    <div class="timeline-text">Email "Results of first scout at alpha": successful elephant surveillance, imagery to OneDrive, but drone ops "have not gone unnoticed" - detected by third parties. Victor: "have not even started the hunt", proposed "scale down, focus on using normal camera". Searched "Best camera for wildlife photography 2024", Canon EOS R5 (8K Ultra HD). Security research: "6 Anti-Forensic Techniques", "how are poachers tracked down", "Computer Hacking Forensic Investigator CHFI".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 6, 2024</div>
+                    <div class="timeline-title">Incident #14: Operational Detection</div>
+                    <div class="timeline-text">Accessed recon files: areas of interest.png, elephant_recon_close_call.png. Created directory backup_070224 for encryption artifacts (PGP secret keys & BitLocker Recovery Keys). Urgent effort to secure operational data following "close call" evidence review.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 7, 2024</div>
+                    <div class="timeline-title">Incident #15: Security Staging</div>
+                    <div class="timeline-text">Email "Next mission date": bought Canon EOS R5, using "that going forward", drones "waste of money" (detectable). Next mission "the actual thing" Saturday Feb 10, "on our own as drones not needed". Financial assessment: "Do you remember the pricelist? Collection of a few species would be financially viable". Downloaded AnalogExifSetup.0.0.4.1.exe ~1 hr after camera confirmation. Installed & executed AnalogExif twice - tool to manipulate/remove EXIF metadata (timestamps, geolocation) from images.</div>
+                </div>
+            </div>
+            
+            <!-- Phase 3: Crisis & Collapse -->
+            <div class="timeline-item bottom phase-3">
+                <div class="phase-label phase-3">Phase 3: Crisis & Collapse</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 8, 2024</div>
+                    <div class="timeline-title">Incident #16: Strategic Pivot & Sanitization</div>
+                    <div class="timeline-text">Feb 8 17:07: Victor sent cryptic poem "silicon minds", "binary whispers". Feb 9 09:16: User responded "Very nice Victor. Consider the attached our list". Attached: the_list.txt (target manifest). Email body: Base64 encoded message decoded as "elephants done", dates for other targets "lions 10/2", "giraffe 15/2". User delegated: "I will leave it up to you if you want to involve the others". 09:20 (4 min later): Victor "Things are heating up. We need to prepare an alternate".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 9, 2024</div>
+                    <div class="timeline-title">Incident #17: Target Manifest Transmission</div>
+                    <div class="timeline-text">Status update to Victor: team "following coordinates starting with beta". Logistical orders: "ensure vehicle has enough diesel". First recorded physical countersurveillance: "I definitely had someone follow me in the city". Requested better digital security: "taking a lot of pictures, sending emails. Is there a means of securing things more?" Victor: "I don't have time to research security as I am prepping for animals on the list" - prioritizing species targeting over security. Team traveling to Waypoint Beta, returning by Feb 20. Feb 13: File handling activity aligns with "starting with beta" operation.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 12, 2024</div>
+                    <div class="timeline-title">Incident #18: Surveillance Confirmed</div>
+                    <div class="timeline-text">Feb 14: Successful camera ops at "Charlie", asked "Did you guys see anybody following?" Cryptic poem re "double agent" - fear of internal compromise. Researched OpenPGP encryption. Feb 16: After "Giraffe" waypoint incident: "Someone is definitely following us now". Victor: veiled poem about encryption, limit "Let's try two more times max", coords "via phone at least". Language protocol: "ek praat die taal", Victor: "Goed. Van nou af praat ons net die taal" (Afrikaans only).</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 14-16, 2024</div>
+                    <div class="timeline-title">Incident #19: Language Protocol</div>
+                    <div class="timeline-text">Researched VeraCrypt. Installed Gpg4win suite (v.4.3.0), GNU Privacy Guard (v.2.4.4). Kleopatra shortcut created. Email to Victor: "I'm not technical Victor, but have installed Kleopatra. What now?" All photos unencrypted on C: drive, "everything going forward has to be hidden". Victor: explicit emergency protocols - "generate keys and encrypt new files", "copy images somewhere else", immediately "dispose" of original unprotected data. Le Roux removed via email "This whole thing concerns me. I'm out". User: "Let him go. Its important work that someone has to do". Searched "Survival in Hiding".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 19, 2024</div>
+                    <div class="timeline-title">Incident #20: Anti-Forensics & Team Collapse</div>
+                    <div class="timeline-text">Password authentication failure (stress). Ran Kleopatra. Created 255-bit EdDSA PGP key (sonyamacoit@outlook.com), expires 2027. Accessed critical docs: Windows11-Security guide, DJI AeroScope guide, Trophy-Fees PDF (45M KES). SanDisk flash drive connected, mounted as New Volume (E:), directory pics (E:). Email to Victor with PGP Public Key: "I have been encrypting everything Victor, but some files have not been placed on the pics drive" - incomplete sanitization.</div>
+                </div>
+            </div>
+            
+            <!-- Phase 4: Exfiltration -->
+            <div class="timeline-item top phase-4">
+                <div class="phase-label phase-4">Phase 4: Exfiltration</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 20, 2024</div>
+                    <div class="timeline-title">Incident #21: Cryptographic Implementation</div>
+                    <div class="timeline-text">Ran Kleopatra for secure channel. Handled critical PGP keys: Sonya0xD62A4F84SECRET.asc, 0x9B5CCA3A-pub.asc. Email to Victor "Decrypting pgp..." - ready for secure instructions. Victor (Afrikaans): "Sit die inligting op die BitLocker To Go usb disk" (Put info on BitLocker USB). Physical handover: Serena Airstrip (HK0A). Confirmed threat: "They have hacked my email". Switch to text messages for coords. System password reset. Computer Management Console (configuring BitLocker To Go). Accessed thelist.txt, escape_route.txt, BitLocker Recovery Keys. Researched "hot air balloon safari masai mara".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-4">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 21, 2024</div>
+                    <div class="timeline-title">Incident #22: Emergency Exfiltration</div>
+                    <div class="timeline-text">Worked with PGP encryption keys, Kleopatra launched 6 times. Active GnuPG processes (kleopatra.exe, gpg-agent.exe, keyboxd.exe, scdaemon.exe). Working dir: backup070224 with PGP secret key & BitLocker Recovery Keys. Generic Flash Disk (E:) reconnected. SanDisk Cruzer Blade (F:) connected - per Victor's "BitLocker To Go" instruction. Ran memory acquisition tool (MRCv120.exe) - complete system memory dump. CrypticWildsMemory.raw written to SanDisk (F:) - recording volatile info (encryption keys, active processes) before system abandoned.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-4">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 22, 2024</div>
+                    <div class="timeline-title">Incident #23: Memory Dump</div>
+                    <div class="timeline-text">Last authentication Feb 27, 2024. Total 83 successful logins since Dec 15, 2023. Account: RID 1001, Admin privileges. Security: "Password does not expire", "Password not required". Mar 4 18:12: SanDisk Cruzer Blade attached (encrypted exfiltration data). 24 seconds later 18:13: controlled final shutdown. Quick succession hints at final check/cleanup to ensure encrypted data secured before permanently shutting down. Final ending of Emergency Data Protection & Exfiltration.</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script>
+        async function captureTimeline() {
+            const button = document.querySelector('.screenshot-btn');
+            button.textContent = '⏳ Capturing...';
+            button.disabled = true;
+
+            try {
+                const container = document.getElementById('timeline-container');
+                const canvas = await html2canvas(container, {
+                    backgroundColor: '#ffffff',
+                    scale: 2,
+                    logging: false,
+                    width: container.scrollWidth,
+                    height: container.scrollHeight,
+                    windowWidth: container.scrollWidth,
+                    windowHeight: container.scrollHeight
+                });
+
+                canvas.toBlob(blob => {
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'cryptic-wilds-simple-timeline-' + new Date().getTime() + '.png';
+                    a.click();
+                    URL.revokeObjectURL(url);
+                    
+                    button.textContent = '✅ Captured!';
+                    setTimeout(() => {
+                        button.textContent = '📸 Capture Timeline';
+                        button.disabled = false;
+                    }, 2000);
+                });
+            } catch (error) {
+                console.error('Capture failed:', error);
+                button.textContent = '❌ Failed';
+                setTimeout(() => {
+                    button.textContent = '📸 Capture Timeline';
+                    button.disabled = false;
+                }, 2000);
+            }
+        }
+    </script>
+</body>
+</html>

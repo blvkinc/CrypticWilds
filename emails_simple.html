@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptic Wilds - Email Communications Timeline</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #666;
+        }
+        
+        .screenshot-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .timeline-container {
+            max-width: 100%;
+            height: 100vh;
+            overflow-x: auto;
+            padding: 100px 50px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .timeline {
+            top: 50%;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-width: 4000px;
+            padding: 0 50px;
+        }
+        
+        /* Main horizontal line */
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #333;
+            transform: translateY(-50%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            width: 280px;
+            text-align: center;
+        }
+        
+        /* Vertical connector line */
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            background: #666;
+            transform: translateX(-50%);
+        }
+        
+        /* Top items - connector goes up */
+        .timeline-item.top::before {
+            bottom: 50%;
+            height: 120px;
+        }
+        
+        /* Bottom items - connector goes down */
+        .timeline-item.bottom::before {
+            top: 50%;
+            height: 120px;
+        }
+        
+        /* Dot on the main line */
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            border: 3px solid white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        /* Phase colors for dots */
+        .phase-1 .timeline-dot { background: #4CAF50; }
+        .phase-2 .timeline-dot { background: #2196F3; }
+        .phase-3 .timeline-dot { background: #FF9800; }
+        .phase-4 .timeline-dot { background: #F44336; }
+        
+        /* Content box */
+        .timeline-content {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 280px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+        
+        .timeline-item.top .timeline-content {
+            bottom: calc(50% + 130px);
+        }
+        
+        .timeline-item.bottom .timeline-content {
+            top: calc(50% + 130px);
+        }
+        
+        .timeline-date {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .timeline-title {
+            font-size: 0.95em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        
+        .timeline-text {
+            font-size: 0.85em;
+            line-height: 1.5;
+            color: #666;
+            max-height: 150px;
+            overflow: hidden;
+        }
+        
+        /* Phase labels */
+        .phase-label {
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        
+        .phase-label.phase-1 { background: #4CAF50; top: -60px; }
+        .phase-label.phase-2 { background: #2196F3; top: -60px; }
+        .phase-label.phase-3 { background: #FF9800; top: -60px; }
+        .phase-label.phase-4 { background: #F44336; top: -60px; }
+    </style>
+</head>
+<body>
+    <button class="screenshot-btn" onclick="captureTimeline()">📸 Capture Timeline</button>
+    
+    <div class="header">
+        <h1>📧 Cryptic Wilds Investigation</h1>
+        <div class="subtitle">Communication Timeline of User "Sonya Macoit"</div>
+    </div>
+    
+    <div class="timeline-container" id="timeline-container">
+        <div class="timeline">
+
+            <!-- Phase 1: Planning -->
+            <div class="timeline-item top phase-1">
+                <div class="phase-label phase-1">Phase 1: Planning</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024</div>
+                    <div class="timeline-title">Mission Logistics and Preliminary Analysis</div>
+                    <div class="timeline-text">Sonya outlines usage of "Google product" for plotting and establishes Waypoint Alpha.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024</div>
+                    <div class="timeline-title">Re: Mission Logistics...</div>
+                    <div class="timeline-text">Martene requests specific coordinates to review satellite imagery.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024</div>
+                    <div class="timeline-title">Re: Mission Logistics...</div>
+                    <div class="timeline-text">Sonya sends specific coordinates (-1.4604042, 35.2205633) to Martene.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024</div>
+                    <div class="timeline-title">RE: copy of message to local talent</div>
+                    <div class="timeline-text">Martene confirms "Victor" (local talent) is engaged and discusses drone night vision/battery.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 4, 2024</div>
+                    <div class="timeline-title">Re: Fw: RE: Job opportunity</div>
+                    <div class="timeline-text">Sonya sends links to DJI Enterprise/Thermal drones to Martene, stating "Let me first look at some of these".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 8, 2024</div>
+                    <div class="timeline-title">Re: Test Results</div>
+                    <div class="timeline-text">Sonya provides feedback to Martene on drone altitude and communication protocols.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 9, 2024</div>
+                    <div class="timeline-title">Sonya Macoit shared a folder...</div>
+                    <div class="timeline-text">Sonya shares the OneDrive folder "mission specs" with Victor.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 11, 2024</div>
+                    <div class="timeline-title">FW: drone laws in Kenya</div>
+                    <div class="timeline-text">Martene warns Sonya to "avoid attention" and sends links to legal restrictions.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 11, 2024</div>
+                    <div class="timeline-title">Fwd: FW: drone laws in Kenya</div>
+                    <div class="timeline-text">Sonya tasks Victor with sourcing permits and notes the 400ft ceiling.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 15, 2024</div>
+                    <div class="timeline-title">Update: Permits & Drones</div>
+                    <div class="timeline-text">Victor confirms permits are finalized and requests a meeting date in Nairobi.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 16, 2024</div>
+                    <div class="timeline-title">Re: Update: Permits & Drones</div>
+                    <div class="timeline-text">Sonya proposes Jan 28th for the meeting and requests a location.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 16, 2024</div>
+                    <div class="timeline-title">Re: Update: Permits & Drones</div>
+                    <div class="timeline-text">Victor confirms Crowne Plaza as the rendezvous, noting it is "easier and safer".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 17, 2024</div>
+                    <div class="timeline-title">Re: Update: Permits & Drones</div>
+                    <div class="timeline-text">Sonya accelerates the timeline: "Move everything up one week"; arriving Jan 22.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 19, 2024</div>
+                    <div class="timeline-title">Meeting Confirmation</div>
+                    <div class="timeline-text">Victor confirms the Jan 23 meeting and introduces a new local (Luna).</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 19, 2024</div>
+                    <div class="timeline-title">Re: Meeting Confirmation</div>
+                    <div class="timeline-text">Martene confirms attendance but notes a fee increase due to short notice.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 19, 2024</div>
+                    <div class="timeline-title">Re: Meeting Confirmation</div>
+                    <div class="timeline-text">Sonya approves the fee but sets a limit: "Let's not get carried away".</div>
+                </div>
+            </div>
+            
+            <!-- Phase 2: Execution -->
+            <div class="timeline-item top phase-2">
+                <div class="phase-label phase-2">Phase 2: Execution</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 23, 2024</div>
+                    <div class="timeline-title">Surveillance Concern</div>
+                    <div class="timeline-text">Sonya raises the first suspicion of surveillance and proposes a move to "Waypoint Omega".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 23, 2024</div>
+                    <div class="timeline-title">Key to success</div>
+                    <div class="timeline-text">Victor sends the poem "Bitterbessie Dagbreek" as a steganographic code.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 24, 2024</div>
+                    <div class="timeline-title">Re: Key to success</div>
+                    <div class="timeline-text">Sonya asks "What is this about?" after installing Steghide.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 26, 2024</div>
+                    <div class="timeline-title">RE: Some pictures I took</div>
+                    <div class="timeline-text">Martene sends drone setup photos and requests secrecy ("keep this amongst ourselves").</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 26, 2024</div>
+                    <div class="timeline-title">Re: Some pictures I took</div>
+                    <div class="timeline-text">Sonya sends `the_group.jpg` and notes a timer was used.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 26, 2024</div>
+                    <div class="timeline-title">Contract Docs</div>
+                    <div class="timeline-text">Sonya rejects `deal_docs.jpg` quality and requests physical copies from Victor.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 5, 2024</div>
+                    <div class="timeline-title">Mission Prep</div>
+                    <div class="timeline-text">Sonya issues final prep instructions: "finalize all preparations".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 6, 2024</div>
+                    <div class="timeline-title">Results of first scout at alpha</div>
+                    <div class="timeline-text">Sonya warns "Have not gone unnoticed" and confirms drone detection.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 6, 2024</div>
+                    <div class="timeline-title">Re: Results of first scout...</div>
+                    <div class="timeline-text">Victor suggests abandoning drones for a "normal camera".</div>
+                </div>
+            </div>
+
+            <!-- Phase 3: Crisis & Collapse -->
+            <div class="timeline-item bottom phase-3">
+                <div class="phase-label phase-3">Phase 3: Crisis & Collapse</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 8, 2024</div>
+                    <div class="timeline-title">Next mission date</div>
+                    <div class="timeline-text">Sonya confirms Canon R5 purchase: "drones are not needed".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 8, 2024</div>
+                    <div class="timeline-title">(No Subject)</div>
+                    <div class="timeline-text">Victor sends a cryptic poem ("silicon minds") triggering the list transfer.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 9, 2024</div>
+                    <div class="timeline-title">Re: (No Subject)</div>
+                    <div class="timeline-text">Sonya sends `the_list.txt` + Base64 encoded schedule.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 9, 2024</div>
+                    <div class="timeline-title">Re: (No Subject)</div>
+                    <div class="timeline-text">Victor warns "Things are heating up... prepare an alternate".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 12, 2024</div>
+                    <div class="timeline-title">Update: Waypoint Beta</div>
+                    <div class="timeline-text">Sonya confirms "Definitely had someone follow me" and requests security guidance.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 12, 2024</div>
+                    <div class="timeline-title">Re: Update: Waypoint Beta</div>
+                    <div class="timeline-text">Victor prioritizes "animals on the list" over security research.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 14, 2024</div>
+                    <div class="timeline-title">(No Subject)</div>
+                    <div class="timeline-text">Sonya sends a cryptic poem about a "double agent".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 16, 2024</div>
+                    <div class="timeline-title">Giraffe Incident</div>
+                    <div class="timeline-text">Sonya confirms "Someone is definitely following us now."</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 16, 2024</div>
+                    <div class="timeline-title">Re: Giraffe Incident</div>
+                    <div class="timeline-text">Victor mandates protocol: "Van nou af praat ons net die taal" (Afrikaans protocol).</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 19, 2024</div>
+                    <div class="timeline-title">Data Issue</div>
+                    <div class="timeline-text">Sonya admits unencrypted photos are on the C: drive; asks "What now?".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 19, 2024</div>
+                    <div class="timeline-title">Re: Data Issue</div>
+                    <div class="timeline-text">Victor orders: Encrypt new files, "dispose" of originals.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 19, 2024</div>
+                    <div class="timeline-title">Withdrawal</div>
+                    <div class="timeline-text">Martene le Roux withdraws: "This whole thing concerns me. I'm out."</div>
+                </div>
+            </div>
+            
+            <!-- Phase 4: Exfiltration -->
+            <div class="timeline-item bottom phase-4">
+                <div class="phase-label phase-4">Phase 4: Exfiltration</div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 20, 2024</div>
+                    <div class="timeline-title">Keys</div>
+                    <div class="timeline-text">Sonya sends PGP Public Key to Victor, admitting some files were missed.</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-4">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 21, 2024</div>
+                    <div class="timeline-title">(No Subject)</div>
+                    <div class="timeline-text">Sonya signals "Decrypting pgp..."</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item bottom phase-4">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 21, 2024</div>
+                    <div class="timeline-title">(No Subject)</div>
+                    <div class="timeline-text">Victor orders: "Sit die inligting op die BitLocker To Go usb disk".</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item top phase-4">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Feb 21, 2024</div>
+                    <div class="timeline-title">Urgent</div>
+                    <div class="timeline-text">Victor warns "They have compromised my email... switch to text".</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script>
+        async function captureTimeline() {
+            const button = document.querySelector('.screenshot-btn');
+            button.textContent = '⏳ Capturing...';
+            button.disabled = true;
+
+            try {
+                const container = document.getElementById('timeline-container');
+                const canvas = await html2canvas(container, {
+                    backgroundColor: '#ffffff',
+                    scale: 2,
+                    logging: false,
+                    width: container.scrollWidth,
+                    height: container.scrollHeight,
+                    windowWidth: container.scrollWidth,
+                    windowHeight: container.scrollHeight
+                });
+
+                canvas.toBlob(blob => {
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'cryptic-wilds-emails-timeline-' + new Date().getTime() + '.png';
+                    a.click();
+                    URL.revokeObjectURL(url);
+                    
+                    button.textContent = '✅ Captured!';
+                    setTimeout(() => {
+                        button.textContent = '📸 Capture Timeline';
+                        button.disabled = false;
+                    }, 2000);
+                });
+            } catch (error) {
+                console.error('Capture failed:', error);
+                button.textContent = '❌ Failed';
+                setTimeout(() => {
+                    button.textContent = '📸 Capture Timeline';
+                    button.disabled = false;
+                }, 2000);
+            }
+        }
+    </script>
+</body>
+</html>

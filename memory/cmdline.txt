@@ -1,0 +1,157 @@
+Volatility 3 Framework 2.27.0
+
+PID	Process	Args
+
+4	System	-
+88	Registry	-
+376	smss.exe	\SystemRoot\System32\smss.exe
+532	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+600	wininit.exe	wininit.exe
+620	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+708	winlogon.exe	winlogon.exe
+724	services.exe	C:\Windows\system32\services.exe
+768	lsass.exe	C:\Windows\system32\lsass.exe
+896	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p
+924	fontdrvhost.ex	"fontdrvhost.exe"
+916	fontdrvhost.ex	"fontdrvhost.exe"
+1008	svchost.exe	C:\Windows\system32\svchost.exe -k RPCSS -p
+508	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p -s LSM
+856	LogonUI.exe	-
+784	dwm.exe	"dwm.exe"
+1132	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s DsmSvc
+1148	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork -p
+1176	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s lmhosts
+1232	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -s BTAGService
+1240	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s BthAvctpSvc
+1252	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s bthserv
+1308	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s TimeBrokerSvc
+1316	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s NcbService
+1444	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Schedule
+1500	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s nsi
+1528	svchost.exe	C:\Windows\system32\svchost.exe -k UserProfileService -p -s ProfSvc
+1588	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s DispBrokerDesktopSvc
+1608	svchost.exe	C:\Windows\System32\svchost.exe -k netprofm -p -s netprofm
+1664	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s UserManager
+1700	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s DeviceAssociationService
+1956	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s EventLog
+1976	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService -p
+2012	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p -s Themes
+2020	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s SysMain
+2028	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s EventSystem
+2080	MemCompression	-
+2092	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s SENS
+2172	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s Dhcp
+2188	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s AudioEndpointBuilder
+2212	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s FontCache
+2376	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+2408	svchost.exe	C:\Windows\system32\svchost.exe -k appmodel -p -s StateRepository
+2432	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s WinHttpAutoProxySvc
+2492	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s TextInputManagementService
+2500	sihost.exe	sihost.exe
+2516	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+2652	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s webthreatdefusersvc
+2704	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+2716	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+2784	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s WpnUserService
+2844	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s TokenBroker
+2920	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p -s ShellHWDetection
+2996	taskhostw.exe	taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+3112	spoolsv.exe	C:\Windows\System32\spoolsv.exe
+3236	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p
+3316	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p -s LanmanWorkstation
+3436	ctfmon.exe	"ctfmon.exe"
+3556	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s LanmanServer
+3760	armsvc.exe	"C:\Program Files (x86)\Common Files\Adobe\ARM\1.0\armsvc.exe"
+3772	svchost.exe	C:\Windows\System32\svchost.exe -k utcsvc -p
+3780	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService -p
+3800	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNoNetwork -p -s DPS
+3828	svchost.exe	C:\Windows\system32\svchost.exe -k osprivacy -p -s camsvc
+3848	svchost.exe	C:\Windows\System32\svchost.exe -k NetSvcs -p -s iphlpsvc
+3924	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s TrkWks
+3940	VGAuthService.	"C:\Program Files\VMware\VMware Tools\VMware VGAuth\VGAuthService.exe"
+3960	vmtoolsd.exe	"C:\Program Files\VMware\VMware Tools\vmtoolsd.exe"
+3952	vm3dservice.ex	C:\Windows\system32\vm3dservice.exe
+3976	MsMpEng.exe	"C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.23110.3-0\MsMpEng.exe"
+4012	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Winmgmt
+4044	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s WpnService
+4076	vm3dservice.ex	vm3dservice.exe -n
+4424	userinit.exe	-
+4452	explorer.exe	C:\Windows\Explorer.EXE
+4596	dllhost.exe	C:\Windows\system32\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}
+4664	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s CDPSvc
+4756	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -s RmSvc
+5104	AggregatorHost	AggregatorHost.exe
+1324	WmiPrvSE.exe	C:\Windows\system32\wbem\wmiprvse.exe
+1908	svchost.exe	C:\Windows\system32\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc
+4372	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Appinfo
+5904	SearchHost.exe	"C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe" -ServerName:CortanaUI.AppXstmwaab17q5s3y22tp6apqz7a45vwv65.mca
+5912	StartMenuExper	"C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca
+6052	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+6132	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+5416	svchost.exe	C:\Windows\system32\svchost.exe -k UdkSvcGroup -s UdkUserSvc
+5700	msdtc.exe	C:\Windows\System32\msdtc.exe
+6232	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{973D20D7-562D-44B9-B70B-5A0F49CCDF3F}
+6732	LockApp.exe	"C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe" -ServerName:WindowsDefaultLockScreen.AppX7y4nbzq37zn4ks9k7amqjywdat7d3j2z.mca
+6608	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+6160	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s lfsvc
+6588	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p -s SSDPSRV
+6592	LocationNotifi	"C:\Windows\System32\LocationNotificationWindows.exe"
+7016	SearchIndexer.	C:\Windows\system32\SearchIndexer.exe /Embedding
+7228	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s NPSMSvc
+7456	GoogleCrashHan	"C:\Program Files (x86)\Google\Update\1.3.36.363\GoogleCrashHandler.exe"
+7532	NisSrv.exe	"C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.23110.3-0\NisSrv.exe"
+7616	GoogleCrashHan	"C:\Program Files (x86)\Google\Update\1.3.36.363\GoogleCrashHandler64.exe"
+6836	SecurityHealth	"C:\Windows\System32\SecurityHealthSystray.exe" 
+7304	SecurityHealth	C:\Windows\system32\SecurityHealthService.exe
+5128	vmtoolsd.exe	"C:\Program Files\VMware\VMware Tools\vmtoolsd.exe" -n vmusr
+7276	msedge.exe	-
+2236	OneDrive.exe	"C:\Users\Sonya\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+8688	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s PcaSvc
+8208	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+8332	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p
+8840	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s StorSvc
+8928	uhssvc.exe	"C:\Program Files\Microsoft Update Health Tools\uhssvc.exe"
+8912	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s UsoSvc
+9132	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s wscsvc
+1080	SystemSettings	"C:\Windows\ImmersiveControlPanel\SystemSettings.exe" -ServerName:microsoft.windows.immersivecontrolpanel
+5268	ApplicationFra	C:\Windows\system32\ApplicationFrameHost.exe -Embedding
+2056	HxOutlook.exe	"C:\Program Files\WindowsApps\microsoft.windowscommunicationsapps_16005.14326.21830.0_x64__8wekyb3d8bbwe\HxOutlook.exe" -ServerName:microsoft.windowslive.mail.AppXfbjsbkxvprcgqg6q4c9jfr0pn3kv9x5s.mca
+2168	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+2680	HxTsr.exe	"C:\Program Files\WindowsApps\microsoft.windowscommunicationsapps_16005.14326.21830.0_x64__8wekyb3d8bbwe\HxTsr.exe" -ServerName:Hx.IPC.Server
+1736	svchost.exe	-
+7380	svchost.exe	C:\Windows\system32\svchost.exe -k InvSvcGroup -p -s InventorySvc
+8784	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p
+9032	AdobeCollabSyn	"C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe"
+7632	AdobeCollabSyn	"C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe" --type=collab-renderer --proc=9032
+8820	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s DisplayEnhancementService
+6040	ShellExperienc	"C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe" -ServerName:App.AppXtk181tbxbce2qsex02s8tw7hfxa9xb3t.mca
+6640	svchost.exe	C:\Windows\system32\svchost.exe -k WebThreatDefense -p -s webthreatdefsvc
+3136	svchost.exe	C:\Windows\System32\svchost.exe -k LocalService -p -s LicenseManager
+7032	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -s W32Time
+5196	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s DsSvc
+7560	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p -s BDESVC
+2940	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+5028	WUDFHost.exe	"C:\Windows\System32\WUDFHost.exe" -HostGUID:{193a1820-d9ac-4997-8c55-be817523f6aa} -IoEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-bb1ee333-9baf-44ca-a68b-d4dc5d979626 -SystemEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-5ec35665-df7d-403d-8911-1263a158ef3e -IoCancelEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-9110f187-d3ba-4b11-b1cb-33ca6bbdc352 -NonStateChangingEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-b5b2006c-b8d1-494d-98fc-2fe8a423920a -LifetimeId:3324aa84-4289-46f7-8a45-921d1871ddd6 -DeviceGroupId:WpdFsGroup -HostArg:0
+2508	thunderbird.ex	"C:\Program Files\Mozilla Thunderbird\thunderbird.exe" 
+8540	thunderbird.ex	"C:\Program Files\Mozilla Thunderbird\thunderbird.exe" -contentproc --channel="2508.0.760933227\1778166771" -parentBuildID 20240216174500 -prefsHandle 1900 -prefMapHandle 1872 -prefsLen 9340 -prefMapSize 255933 -appDir "C:\Program Files\Mozilla Thunderbird" - {0f3fc145-84b6-4338-b036-409be9ad5d32} 2508 "\\.\pipe\gecko-crash-server-pipe.2508" 1992 216a05cd558 gpu
+8136	thunderbird.ex	"C:\Program Files\Mozilla Thunderbird\thunderbird.exe" -contentproc --channel="2508.1.433317267\1947311102" -childID 1 -isForBrowser -prefsHandle 2608 -prefMapHandle 3572 -prefsLen 9212 -prefMapSize 255933 -jsInitHandle 1408 -jsInitLen 240916 -parentBuildID 20240216174500 -win32kLockedDown -appDir "C:\Program Files\Mozilla Thunderbird" - {b21670bf-6998-44de-ba0d-72414821a835} 2508 "\\.\pipe\gecko-crash-server-pipe.2508" 3548 216aa390d58 tab
+9048	kleopatra.exe	"C:\Program Files (x86)\Gpg4win\bin\kleopatra.exe" 
+5924	gpg-agent.exe	"C:\Program Files (x86)\GnuPG\bin\gpg-agent.exe" --homedir C:\Users\Sonya\AppData\Roaming\gnupg --use-standard-socket --daemon
+4696	keyboxd.exe	"C:\Program Files (x86)\GnuPG\bin\keyboxd.exe" --homedir C:\Users\Sonya\AppData\Roaming\gnupg --daemon
+8860	scdaemon.exe	"C:\Program Files (x86)\GnuPG\bin\scdaemon.exe" --multi-server
+8712	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window
+8212	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=crashpad-handler "--user-data-dir=C:\Users\Sonya\AppData\Local\Microsoft\Edge\User Data" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler "--database=C:\Users\Sonya\AppData\Local\Microsoft\Edge\User Data\Crashpad" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=121.0.6167.184 "--annotation=exe=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --annotation=plat=Win64 "--annotation=prod=Microsoft Edge" --annotation=ver=121.0.2277.128 --initial-client-data=0x26c,0x270,0x274,0x268,0x2d4,0x7ff857f4bf98,0x7ff857f4bfa4,0x7ff857f4bfb0
+3332	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=gpu-process --no-appcompat-clear --gpu-preferences=WAAAAAAAAADgAAAMAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --mojo-platform-channel-handle=2252 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:2
+1516	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-appcompat-clear --mojo-platform-channel-handle=2536 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:3
+384	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --no-appcompat-clear --mojo-platform-channel-handle=3776 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:8
+8504	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --no-appcompat-clear --first-renderer-process --disable-gpu-compositing --lang=en-US --js-flags=--ms-user-locale=en_GB --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=10 --time-ticks-at-unix-epoch=-1708609162648181 --launch-time-ticks=2653236956 --mojo-platform-channel-handle=5428 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:1
+2372	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --no-appcompat-clear --disable-gpu-compositing --lang=en-US --js-flags=--ms-user-locale=en_GB --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=9 --time-ticks-at-unix-epoch=-1708609162648181 --launch-time-ticks=2653288918 --mojo-platform-channel-handle=5580 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:1
+8680	FileCoAuth.exe	"C:\Users\Sonya\AppData\Local\Microsoft\OneDrive\24.020.0128.0003\FileCoAuth.exe" -Embedding
+4724	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --no-appcompat-clear --disable-gpu-compositing --lang=en-US --js-flags=--ms-user-locale=en_GB --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=16 --time-ticks-at-unix-epoch=-1708609162648181 --launch-time-ticks=2654608995 --mojo-platform-channel-handle=6264 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:1
+7564	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --instant-process --no-appcompat-clear --disable-gpu-compositing --lang=en-US --js-flags=--ms-user-locale=en_GB --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=19 --time-ticks-at-unix-epoch=-1708609162648181 --launch-time-ticks=2655843681 --mojo-platform-channel-handle=6336 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:1
+1728	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --no-appcompat-clear --mojo-platform-channel-handle=7088 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:8
+5684	MRCv120.exe	"C:\Users\Sonya\OneDrive\Desktop\MRCv120.exe" 
+2668	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=en-US --service-sandbox-type=search_indexer --message-loop-type-ui --no-appcompat-clear --mojo-platform-channel-handle=3156 --field-trial-handle=2256,i,3847565733586294610,3086145226562029368,262144 --variations-seed-version /prefetch:8
+1200	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+2756	svchost.exe	-
+38654705673		-

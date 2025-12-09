@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptic Wilds - Web Activity Timeline</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            color: #9b59b6;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #666;
+        }
+        
+        .screenshot-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #9b59b6 0%, #e74c3c 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .timeline-container {
+            max-width: 100%;
+            height: 100vh;
+            overflow-x: auto;
+            padding: 100px 50px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .timeline {
+            top: 50%;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-width: 6000px;
+            padding: 0 50px;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #333;
+            transform: translateY(-50%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            width: 300px;
+            text-align: center;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            background: #666;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item.top::before {
+            bottom: 50%;
+            height: 120px;
+        }
+        
+        .timeline-item.bottom::before {
+            top: 50%;
+            height: 120px;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            border: 3px solid white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        .cat-wildlife .timeline-dot { background: #e74c3c; }
+        .cat-weaponry .timeline-dot { background: #c0392b; }
+        .cat-encryption .timeline-dot { background: #3498db; }
+        .cat-surveillance .timeline-dot { background: #2c3e50; }
+        .cat-evasion .timeline-dot { background: #f39c12; }
+        .cat-steganography .timeline-dot { background: #9b59b6; }
+        .cat-logistics .timeline-dot { background: #27ae60; }
+        
+        .timeline-content {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 300px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+        
+        .timeline-item.top .timeline-content {
+            bottom: calc(50% + 130px);
+        }
+        
+        .timeline-item.bottom .timeline-content {
+            top: calc(50% + 130px);
+        }
+        
+        .timeline-date {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #9b59b6;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .timeline-title {
+            font-size: 0.95em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        
+        .timeline-text {
+            font-size: 0.85em;
+            line-height: 1.5;
+            color: #666;
+            max-height: 150px;
+            overflow: hidden;
+        }
+        
+        .category-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.75em;
+            margin: 2px;
+            color: white;
+        }
+        
+        .badge-wildlife { background: #e74c3c; }
+        .badge-weaponry { background: #c0392b; }
+        .badge-encryption { background: #3498db; }
+        .badge-surveillance { background: #2c3e50; }
+        .badge-evasion { background: #f39c12; }
+        .badge-steganography { background: #9b59b6; }
+        .badge-logistics { background: #27ae60; }
+        
+        .phase-label {
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            white-space: nowrap;
+            background: #9b59b6;
+            top: -60px;
+        }
+    </style>
+</head>
+<body>
+    <button class="screenshot-btn" onclick="captureTimeline()">📸 Capture Timeline</button>
+    
+    <div class="header">
+        <h1>🌐 Cryptic Wilds Investigation</h1>
+        <div class="subtitle">Web Activity Timeline - Key Research & Reconnaissance</div>
+    </div>
+    
+    <div class="timeline-container" id="timeline-container">
+        <div class="timeline">
+            <!-- 1. Dec 19, 2023 14:23 - Surveillance -->
+            <div class="timeline-item top cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Dec 19, 2023 14:23</div>
+                    <div class="timeline-title">#1-2: Browser Setup</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Surveillance</span><br>
+                        Bing search for Chrome (2 accesses) - Initial operational setup
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Dec 19, 2023 14:25 - Encryption -->
+            <div class="timeline-item bottom cat-encryption">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Dec 19, 2023 14:25</div>
+                    <div class="timeline-title">#3-4: Secure Email Setup</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-encryption">Encryption</span><br>
+                        Google search + Thunderbird.net (45 total accesses) - Establishing encrypted communications
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Dec 19, 2023 14:39 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Dec 19, 2023 14:39</div>
+                    <div class="timeline-title">#5-19: Google Earth Initial Recon</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth searches (330+ accesses) - Panning across Africa, zooming into target region
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Dec 19, 2023 14:40 - Logistics -->
+            <div class="timeline-item bottom cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Dec 19, 2023 14:40</div>
+                    <div class="timeline-title">#20-47: Talek, Kenya Deep Dive</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Extensive Google Earth searches for "Talek, Kenya" (616+ accesses) - Detailed reconnaissance of operational staging area
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Jan 2, 2024 11:36 - Logistics -->
+            <div class="timeline-item top cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:36</div>
+                    <div class="timeline-title">#48: Google Earth Static Resource</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth multi-threaded version access - Continued mapping operations
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Jan 2, 2024 11:37 - Encryption -->
+            <div class="timeline-item bottom cat-encryption">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:37</div>
+                    <div class="timeline-title">#49-50: Thunderbird Revisit</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-encryption">Encryption</span><br>
+                        Thunderbird holiday page (2 accesses) - Maintaining secure email infrastructure
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Jan 2, 2024 11:37 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:37</div>
+                    <div class="timeline-title">#51: Masai Mara Search</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google search: "the masai mara" (22 accesses) - Target location research
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Jan 2, 2024 11:39 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:39</div>
+                    <div class="timeline-title">#52-62: Masai Mara Wikipedia</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Wikipedia Masai Mara images & articles (247+ accesses) - Studying terrain, wildlife patterns, Sekenani Gate, river crossings
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. Jan 2, 2024 11:48 - Wildlife -->
+            <div class="timeline-item top cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:48</div>
+                    <div class="timeline-title">#63-76: African Bush Elephant Study</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        Wikipedia African bush elephant (316+ accesses) - Anatomy, skeleton, molars, behavior, herd patterns, baby elephants
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. Jan 2, 2024 11:50 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:50</div>
+                    <div class="timeline-title">#77-80: Elephant Hunting Research</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        Knysna elephants Wikipedia + Google "hunting elephants" + HuntInAfrica.com (88 accesses) - Hunting techniques & methods
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. Jan 2, 2024 11:54 - Weaponry -->
+            <div class="timeline-item top cat-weaponry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 11:54</div>
+                    <div class="timeline-title">#81-82: Caliber Comparison</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span>
+                        <span class="category-badge badge-weaponry">Weaponry</span><br>
+                        AfricaHunting.com (44 accesses) - "416 Remington Magnum V.S. 458 Winchester Magnum" comparison
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. Jan 2, 2024 12:09 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 12:09</div>
+                    <div class="timeline-title">#83-84: Bullet Safaris</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        BulletSafaris.com (23 accesses) - Safari outfitter research
+                    </div>
+                </div>
+            </div>
+
+            <!-- 13. Jan 2, 2024 12:59 - Steganography -->
+            <div class="timeline-item top cat-steganography">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 12:59</div>
+                    <div class="timeline-title">#85-86: YouTube Video</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-steganography">Steganography</span>
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        YouTube (45 accesses) - "Crocodile Hunt with Bullet Safaris with Nathan Askew" - Potential steganography vector
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14. Jan 2, 2024 13:02 - Weaponry -->
+            <div class="timeline-item bottom cat-weaponry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:02</div>
+                    <div class="timeline-title">#87: .416 Remington Magnum</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-weaponry">Weaponry</span><br>
+                        Wikipedia (22 accesses) - ".416 Remington Magnum" specifications
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15. Jan 2, 2024 13:03 - Weaponry -->
+            <div class="timeline-item top cat-weaponry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:03</div>
+                    <div class="timeline-title">#88-89: Model 700 Safari Rifle</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span>
+                        <span class="category-badge badge-weaponry">Weaponry</span><br>
+                        Google search (45 accesses) - "Model 700 Safari KS rifle"
+                    </div>
+                </div>
+            </div>
+
+            <!-- 16. Jan 2, 2024 13:04 - Weaponry -->
+            <div class="timeline-item bottom cat-weaponry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:04</div>
+                    <div class="timeline-title">#90-92: Rifle Images</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span>
+                        <span class="category-badge badge-weaponry">Weaponry</span><br>
+                        AfricaHunting.com (45 accesses) - Remington 700 KS Safari 416 Rem Mag & Winchester M70 images
+                    </div>
+                </div>
+            </div>
+
+            <!-- 17. Jan 2, 2024 13:05 - Weaponry -->
+            <div class="timeline-item top cat-weaponry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:05</div>
+                    <div class="timeline-title">#93-94: Cartridge Comparison</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-weaponry">Weaponry</span><br>
+                        Wikipedia (46 accesses) - Rifle cartridge comparison images & tables
+                    </div>
+                </div>
+            </div>
+
+            <!-- 18. Jan 2, 2024 13:07 - Weaponry -->
+            <div class="timeline-item bottom cat-weaponry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:07</div>
+                    <div class="timeline-title">#95-96: .22 Hornet Research</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-weaponry">Weaponry</span><br>
+                        Wikipedia (44 accesses) - ".22 Hornet" cartridge images
+                    </div>
+                </div>
+            </div>
+
+            <!-- 19. Jan 2, 2024 13:18 - Wildlife -->
+            <div class="timeline-item top cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:18</div>
+                    <div class="timeline-title">#97: Trophy Fee Price List</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        HuntInAfrica.com (22 accesses) - "2024-Wish-List-Trophy-Fees-with-Pics.pdf" downloaded
+                    </div>
+                </div>
+            </div>
+
+            <!-- 20. Jan 2, 2024 13:20 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:20</div>
+                    <div class="timeline-title">#98-99: Pricing & Talek Return</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span>
+                        <span class="category-badge badge-logistics">Logistics</span><br>
+                        HuntInAfrica.com pricelist (23 accesses) + Google Earth Talek return (25 accesses)
+                    </div>
+                </div>
+            </div>
+
+            <!-- 21. Jan 2, 2024 13:21 - Logistics -->
+            <div class="timeline-item top cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:21</div>
+                    <div class="timeline-title">#100-109: Intensive Talek Mapping</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth Talek coordinates (218+ accesses) - Precise location pinpointing and route planning
+                    </div>
+                </div>
+            </div>
+
+            <!-- 22. Jan 2, 2024 13:28 - Logistics -->
+            <div class="timeline-item bottom cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:28</div>
+                    <div class="timeline-title">#110-112: Talek Coordinate Refinement</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (66 accesses) - Fine-tuning exact coordinates
+                    </div>
+                </div>
+            </div>
+
+            <!-- 23. Jan 2, 2024 13:33 - Logistics -->
+            <div class="timeline-item top cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:33</div>
+                    <div class="timeline-title">#113: Talek Position Check</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (22 accesses) - Verification of staging area
+                    </div>
+                </div>
+            </div>
+
+            <!-- 24. Jan 2, 2024 13:52 - Logistics -->
+            <div class="timeline-item bottom cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:52</div>
+                    <div class="timeline-title">#114-143: Extended Talek Surveillance</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (660+ accesses) - Extensive mapping of Talek region, multiple coordinate checks
+                    </div>
+                </div>
+            </div>
+
+            <!-- 25. Jan 2, 2024 13:55 - Wildlife -->
+            <div class="timeline-item top cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 2, 2024 13:55</div>
+                    <div class="timeline-title">#144: Skyship Balloon Safaris</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        SkyshipBalloonSafaris.com (22 accesses) - Aerial reconnaissance research
+                    </div>
+                </div>
+            </div>
+
+            <!-- 26. Jan 3, 2024 08:42 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024 08:42</div>
+                    <div class="timeline-title">#145: Local Trophy Fee PDF</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        Local file access - "2024-Wish-List-Trophy-Fees-with-Pics.pdf" reviewed
+                    </div>
+                </div>
+            </div>
+
+            <!-- 27. Jan 3, 2024 11:06 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024 11:06</div>
+                    <div class="timeline-title">#146-150: Google Earth Restart</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Bing + Google searches for Google Earth (42 accesses) - Resuming reconnaissance operations
+                    </div>
+                </div>
+            </div>
+
+            <!-- 28. Jan 3, 2024 11:09 - Evasion -->
+            <div class="timeline-item bottom cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024 11:09</div>
+                    <div class="timeline-title">#151-166: Masai Mara Coordinates</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (320+ accesses) - Detailed mapping of Masai Mara region, specific coordinate analysis
+                    </div>
+                </div>
+            </div>
+
+            <!-- 29. Jan 3, 2024 11:13 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024 11:13</div>
+                    <div class="timeline-title">#161-166: Precise Location Study</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (123 accesses) - Micro-level terrain analysis
+                    </div>
+                </div>
+            </div>
+
+            <!-- 30. Jan 3, 2024 11:14 - Evasion -->
+            <div class="timeline-item bottom cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024 11:14</div>
+                    <div class="timeline-title">#167-187: Route Planning</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (420+ accesses) - Extensive route mapping, access points, terrain features
+                    </div>
+                </div>
+            </div>
+
+            <!-- 31. Jan 3, 2024 12:01 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 3, 2024 12:01</div>
+                    <div class="timeline-title">#188-215: Extended Mapping</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google Earth (560+ accesses) - Comprehensive operational area mapping
+                    </div>
+                </div>
+            </div>
+
+            <!-- 32. Jan 4, 2024 11:29 - Surveillance -->
+            <div class="timeline-item bottom cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 4, 2024 11:29</div>
+                    <div class="timeline-title">#216: Night Vision Drones</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Surveillance</span><br>
+                        DJI Enterprise (19 accesses) - "Night Vision Drones" research
+                    </div>
+                </div>
+            </div>
+
+            <!-- 33. Jan 4, 2024 11:37 - Surveillance -->
+            <div class="timeline-item top cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 4, 2024 11:37</div>
+                    <div class="timeline-title">#217-221: DJI Aeroscope Research</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Surveillance</span>
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        DJI (37 accesses) - "Anti-poaching drones" + Aeroscope detection system + offline update guide PDF
+                    </div>
+                </div>
+            </div>
+
+            <!-- 34. Jan 4, 2024 11:44 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 4, 2024 11:44</div>
+                    <div class="timeline-title">#222-235: WWF & Mara Elephant Project</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span>
+                        <span class="category-badge badge-surveillance">Surveillance</span><br>
+                        WWF.org (58 accesses) - Human-elephant conflict + MaraElephantProject.org poaching info + DJI anti-poaching drones
+                    </div>
+                </div>
+            </div>
+
+            <!-- 35. Jan 4, 2024 11:58 - Surveillance -->
+            <div class="timeline-item top cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 4, 2024 11:58</div>
+                    <div class="timeline-title">#236-244: DJI Drone Shopping</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Surveillance</span><br>
+                        DJI Store (162 accesses) - Matrice 200 Series + DJI Mavic 3 Pro research & pricing
+                    </div>
+                </div>
+            </div>
+
+            <!-- 36. Jan 5, 2024 11:07 - Surveillance -->
+            <div class="timeline-item bottom cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 5, 2024 11:07</div>
+                    <div class="timeline-title">#245-248: Drone Downloads</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Surveillance</span>
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        DJI (76 accesses) - Mavic 3 Pro + Wildlife Crime Scorecard + Matrice 200 & Aeroscope downloads
+                    </div>
+                </div>
+            </div>
+
+            <!-- 37. Jan 5, 2024 11:08 - Logistics -->
+            <div class="timeline-item top cat-logistics">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 5, 2024 11:08</div>
+                    <div class="timeline-title">#249-259: Storage & Racking</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-logistics">Logistics</span><br>
+                        RackingSolutions.co.uk + ShelvingDirect.co.uk (180 accesses) - Industrial shelving, heavy duty racking, storage furniture
+                    </div>
+                </div>
+            </div>
+
+            <!-- 38. Jan 5, 2024 11:15 - Wildlife -->
+            <div class="timeline-item bottom cat-wildlife">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 5, 2024 11:15</div>
+                    <div class="timeline-title">#260: Ethics of Hunting</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-wildlife">Wildlife</span><br>
+                        Google search (20 accesses) - "the ethics of hunting"
+                    </div>
+                </div>
+            </div>
+
+            <!-- 39. Jan 5, 2024 11:25 - Anti-Forensics -->
+            <div class="timeline-item top cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 5, 2024 11:25</div>
+                    <div class="timeline-title">#265-266: Forensic Analysis Fund</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Anti-Forensics</span><br>
+                        NWCU.police.uk (37 accesses) - National Wildlife Crime Unit "Forensic Analysis Fund" + enforcers conference
+                    </div>
+                </div>
+            </div>
+
+            <!-- 40. Jan 8, 2024 07:58 - Surveillance -->
+            <div class="timeline-item bottom cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 8, 2024 07:58</div>
+                    <div class="timeline-title">#267-277: Drone Flight Research</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Surveillance</span>
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google searches (187 accesses) - "optimum altitude for drone flight" + "drone flight in africa" + Kenya drone laws
+                    </div>
+                </div>
+            </div>
+
+            <!-- 41. Jan 9, 2024 07:26 - Encryption -->
+            <div class="timeline-item top cat-encryption">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 9, 2024 07:26</div>
+                    <div class="timeline-title">#278-279: Advanced Encryption</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-encryption">Encryption</span><br>
+                        Google searches (34 accesses) - "7zip" + "encryption using hidden messages in poetry"
+                    </div>
+                </div>
+            </div>
+
+            <!-- 42. Jan 9, 2024 07:47 - Anti-Forensics -->
+            <div class="timeline-item bottom cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 9, 2024 07:47</div>
+                    <div class="timeline-title">#280-285: Digital Forensics Study</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Anti-Forensics</span><br>
+                        Google + BlueVoyant + NIST (81 accesses) - "cryptography and digital forensics" + forensic tools + HashKeeper + NSRL
+                    </div>
+                </div>
+            </div>
+
+            <!-- 43. Jan 11, 2024 09:44 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 11, 2024 09:44</div>
+                    <div class="timeline-title">#286-289: Flight Bookings</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google + Cheapflights + Opodo (47 accesses) - "flights to kenya" searches
+                    </div>
+                </div>
+            </div>
+
+            <!-- 44. Jan 11, 2024 09:45 - Anti-Forensics -->
+            <div class="timeline-item bottom cat-surveillance">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 11, 2024 09:45</div>
+                    <div class="timeline-title">#290-291: Wireshark Download</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-surveillance">Anti-Forensics</span><br>
+                        Google + Wireshark.org (30 accesses) - Network analysis tool download
+                    </div>
+                </div>
+            </div>
+
+            <!-- 45. Jan 15, 2024 11:25 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 15, 2024 11:25</div>
+                    <div class="timeline-title">#292-298: Nairobi Flight Booking</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Google + Skyscanner (99 accesses) - "flight bookings nairobi" + London to Nairobi flights
+                    </div>
+                </div>
+            </div>
+
+            <!-- 46. Jan 16, 2024 11:08 - Steganography -->
+            <div class="timeline-item bottom cat-steganography">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 16, 2024 11:08</div>
+                    <div class="timeline-title">#300-305: Steganography Research</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-steganography">Steganography</span><br>
+                        LibreOffice download + Wikipedia (30 accesses) - Steganography + detecting steganography in images + forensic examination
+                    </div>
+                </div>
+            </div>
+
+            <!-- 47. Jan 16, 2024 11:16 - Evasion -->
+            <div class="timeline-item top cat-evasion">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Jan 16, 2024 11:16</div>
+                    <div class="timeline-title">#306-346: Nairobi Mapping</div>
+                    <div class="timeline-text">
+                        <span class="category-badge badge-evasion">Evasion</span><br>
+                        Bing Maps + Google Maps (550+ accesses) - Extensive Nairobi city mapping, Westlands area, multiple coordinate checks
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script>
+        function captureTimeline() {
+            const container = document.getElementById('timeline-container');
+            const button = document.querySelector('.screenshot-btn');
+            
+            button.style.display = 'none';
+            
+            const originalOverflow = container.style.overflow;
+            const originalHeight = container.style.height;
+            
+            container.style.overflow = 'visible';
+            container.style.height = 'auto';
+            
+            setTimeout(() => {
+                html2canvas(container, {
+                    scale: 2,
+                    useCORS: true,
+                    allowTaint: true,
+                    backgroundColor: '#ffffff',
+                    width: container.scrollWidth,
+                    height: container.scrollHeight,
+                    windowWidth: container.scrollWidth,
+                    windowHeight: container.scrollHeight
+                }).then(canvas => {
+                    const link = document.createElement('a');
+                    link.download = 'cryptic_wilds_web_activity_timeline.png';
+                    link.href = canvas.toDataURL('image/png');
+                    link.click();
+                    
+                    container.style.overflow = originalOverflow;
+                    container.style.height = originalHeight;
+                    button.style.display = 'block';
+                });
+            }, 500);
+        }
+    </script>
+</body>
+</html>

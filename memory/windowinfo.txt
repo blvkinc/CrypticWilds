@@ -1,0 +1,24 @@
+Volatility 3 Framework 2.27.0
+
+Variable	Value
+
+Kernel Base	0xf80739600000
+DTB	0x1ae000
+Symbols	file:///home/cmp209/Desktop/Cases/Crypticwilds/memory/volatility3/volatility3/symbols/windows/ntkrnlmp.pdb/2A832A6884144D88C39DB4B4DB66D71C-1.json.xz
+Is64Bit	True
+IsPAE	False
+layer_name	0 WindowsIntel32e
+memory_layer	1 FileLayer
+KdVersionBlock	0xf8073a2099a8
+Major/Minor	15.22621
+MachineType	34404
+KeNumberProcessors	2
+SystemTime	2024-02-22 15:01:33+00:00
+NtSystemRoot	C:\Windows
+NtProductType	NtProductWinNt
+NtMajorVersion	10
+NtMinorVersion	0
+PE MajorOperatingSystemVersion	10
+PE MinorOperatingSystemVersion	0
+PE Machine	34404
+PE TimeDateStamp	Fri Jun  2 12:34:15 2023

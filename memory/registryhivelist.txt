@@ -1,0 +1,34 @@
+Volatility 3 Framework 2.27.0
+
+Offset	FileFullPath	File output
+
+0x8000aa675000		Disabled
+0x8000aa663000	\REGISTRY\MACHINE\SYSTEM	Disabled
+0x8000aa6a9000	\REGISTRY\MACHINE\HARDWARE	Disabled
+0x8000ac25b000	\SystemRoot\System32\Config\SOFTWARE	Disabled
+0x8000aaa52000	\Device\HarddiskVolume1\EFI\Microsoft\Boot\BCD	Disabled
+0x8000ad01e000	\SystemRoot\System32\Config\DEFAULT	Disabled
+0x8000ad305000	\SystemRoot\System32\Config\SECURITY	Disabled
+0x8000ad364000	\SystemRoot\System32\Config\SAM	Disabled
+0x8000ad64f000	\??\C:\Windows\ServiceProfiles\NetworkService\NTUSER.DAT	Disabled
+0x8000adb6d000	\??\C:\Windows\ServiceProfiles\LocalService\NTUSER.DAT	Disabled
+0x8000adba4000	\SystemRoot\System32\Config\BBI	Disabled
+0x8000af0ab000	\??\C:\Users\Sonya\ntuser.dat	Disabled
+0x8000af07f000	\??\C:\Users\Sonya\AppData\Local\Microsoft\Windows\UsrClass.dat	Disabled
+0x8000b0a72000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.FileExp_1000.22653.1000.0_x64__cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b0a8b000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.Core_1000.22647.1000.0_x64__cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b0a8d000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.CBS_1000.22684.1000.0_x64__cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b0c11000	\??\C:\Windows\AppCompat\Programs\Amcache.hve	Disabled
+0x8000b0ed7000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.StartMenuExperienceHost_10.0.22621.2506_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b0e08000	\??\C:\Users\Sonya\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\Settings\settings.dat	Disabled
+0x8000b0f3b000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.UI.Xaml.CBS_8.2305.16002.0_x64__8wekyb3d8bbwe\ActivationStore.dat	Disabled
+0x8000b1441000	\??\C:\Users\Sonya\AppData\Local\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\Settings\settings.dat	Disabled
+0x8000b1d3c000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.LockApp_10.0.22621.3007_neutral__cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b1e75000	\??\C:\Users\Sonya\AppData\Local\Packages\Microsoft.LockApp_cw5n1h2txyewy\Settings\settings.dat	Disabled
+0x8000afd4e000	\??\C:\Windows\ServiceProfiles\NetworkService\AppData\Local\Microsoft\Windows\DeliveryOptimization\State\dosvcState.dat	Disabled
+0x8000b4c14000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\windows.immersivecontrolpanel_10.0.6.1000_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b4fa7000	\??\C:\Users\Sonya\AppData\Local\Packages\microsoft.windowscommunicationsapps_8wekyb3d8bbwe\Settings\settings.dat	Disabled
+0x8000b4f0b000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\microsoft.windowscommunicationsapps_16005.14326.21830.0_x64__8wekyb3d8bbwe\ActivationStore.dat	Disabled
+0x8000b515d000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.UI.Xaml.2.7_7.2208.15002.0_x64__8wekyb3d8bbwe\ActivationStore.dat	Disabled
+0x8000b61ce000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.ShellExperienceHost_10.0.22621.3085_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat	Disabled
+0x8000b2638000	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WindowsAppRuntime.CBS_4000.1027.2341.0_x64__8wekyb3d8bbwe\ActivationStore.dat	Disabled
